@@ -1,565 +1,2044 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md.Tajuddin_Portfolio</title>
-    <!-- css link -->
-    <link rel="stylesheet" href="styles/stylesheet.css">
-    <!-- boxicons link -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- js cdn link -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <!-- AOS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- favicon link -->
-    <link rel="icon" type="image/png" href="styles/img/favicon/Taj.png">
-
-    <style>
-        /* Temporary inline styles to ensure visibility */
-        body {
-            opacity: 1 !important;
-            visibility: visible !important;
-        }
-
-        .home-content h3,
-        .home-content h1,
-        .home-content p,
-        .home-sci a,
-        .btn-box {
-            opacity: 1 !important;
-        }
-    </style>
-</head>
-
-<body style="opacity: 1; visibility: visible;">
-    <!-- Header Section Part Start -->
-    <header class="header">
-        <a href="#" class="logo">
-            Portfolio
-        </a>
-        <nav class="navbar">
-            <a href="#home" style="--i:1" class="active">Home</a>
-            <a href="#about" style="--i:2">About</a>
-            <a href="#services" style="--i:3">Skills</a>
-            <a href="#Skills" style="--i:4">Portfolio</a>
-            <a href="#contact" style="--i:5">Contact</a>
-        </nav>
-    </header>
-    <!-- Header Section Part End -->
-
-    <!-- Home Section Part Start -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Md.Tajuddin</h1>
-            <h3>And I'm a <span class="text"></span></h3>
-            <p>I am a Web Developer focused on creating responsive and modern websites using HTML, CSS, JavaScript, PHP,
-                Bootstrap, and Tailwind CSS. I enjoy building clean, efficient, and user-centered web solutions.</p>
-            <div class="home-sci">
-                <a href="#" style="--i:10"><i class='bx bxl-linkedin'></i></a>
-                <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
-                <a href="#" style="--i:7"><i class='bx bxl-facebook'></i></a>
-                <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
-            </div>
-            <a href="#latest-projects" class="btn-box">More About Me</a>
-        </div>
-        <div class="home-img">
-            <div class="glow-circle">
-                <img src="styles/img/Tajuddin.jpg" alt="Md. Tajuddin" />
-            </div>
-        </div>
-        <span class="home-imgHover"></span>
-    </section>
-    <!-- Home Section Part End -->
-
-    <!-- About Section Part Start -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <div id="glow-circle">
-                <img src="styles/img/tajuddin (2).jpg" alt="Md. Tajuddin">
-            </div>
-        </div>
-        <div class="about-text">
-            <h2>About <span>Me</span></h2>
-            <h4>Full Stack Developer!</h4>
-            <p>
-                I am a passionate and detail-oriented Full Stack Developer with a strong academic background in Computer
-                Science and Engineering. I enjoy building complete web applications—from designing clean, responsive
-                user interfaces to developing reliable backend systems and databases. I have hands-on experience working
-                with HTML, CSS, Tailwind CSS, JavaScript, PHP, and Python, along with database management using MySQL
-                and SQL Server.
-            </p>
-            <a href="#latest-projects" class="btn-box">More About Me</a>
-        </div>
-    </section>
-    <!-- About Section Part End -->
-
-    <!-- Services Section Part Start -->
-    <section class="services" id="services">
-        <h2 class="section-title">My <span>Services</span></h2>
-        <div class="services-container">
-            <!-- Card-1 -->
-            <div class="service-box">
-                <img src="styles/services/coffee_shop.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-code"></i>
-                    <h3>Frontend Web Development</h3>
-                    <ul>
-                        <li>Responsive website (Desktop, Tablet, Mobile)</li>
-                        <li>Modern UI using HTML, CSS, JavaScript</li>
-                        <li>Tailwind CSS & Bootstrap</li>
-                        <li>Landing page, portfolio & business website</li>
-                    </ul>
+    <head>
+        <meta charset="UTF-8">
+        <!-- apply saved theme before the page paints (no flash) -->
+        <script>
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'light' || t === 'dark' || t === 'black') document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        </script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Md. Tajuddin – Python/Django Developer | ERP & Full-Stack Web</title>
+        <!-- SEO + LinkedIn/Facebook share preview -->
+        <meta name="description"
+              content="Md. Tajuddin – Python/Django developer building ERP, HR & Payroll and business management systems. Available for jobs and freelance projects.">
+        <meta property="og:title" content="Md. Tajuddin – Python/Django Developer">
+        <meta property="og:description"
+              content="I build ERP, HR & Payroll and business management systems with Django. Open to jobs & freelance projects.">
+        <meta property="og:image"
+              content="https://tajuddin20424.github.io/md_tajuddin_portfolio/styles/img/Tajuddin.jpg">
+        <meta property="og:url"
+              content="https://tajuddin20424.github.io/md_tajuddin_portfolio/">
+        <meta property="og:type" content="website">
+        <!-- Font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- open the connection to the form service early = faster sending -->
+        <link rel="preconnect" href="https://formspree.io" crossorigin>
+        <link rel="dns-prefetch" href="https://formspree.io">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+              rel="stylesheet">
+        <!-- Icons -->
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+              rel="stylesheet">
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <!-- AOS (scroll animation) -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <!-- Main CSS -->
+        <link rel="stylesheet" href="styles/stylesheet.css">
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="styles/img/favicon/Taj.png">
+    </head>
+    <body>
+        <!-- ================= HEADER ================= -->
+        <header class="header" id="header">
+            <a href="#home" class="logo">Tajuddin<span>.</span></a>
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#github">GitHub</a>
+                <a href="#research">Research</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <div class="theme-switch" id="themeSwitch">
+                    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Change theme"
+                            aria-haspopup="true" aria-expanded="false" title="Change theme">
+                        <i class="bx bx-moon" id="themeIcon"></i>
+                    </button>
+                    <div class="theme-menu" id="themeMenu" role="menu">
+                        <span class="theme-menu-title">Theme</span>
+                        <button type="button" role="menuitem" data-theme-set="dark"><i class="bx bx-moon"></i> Dark</button>
+                        <button type="button" role="menuitem" data-theme-set="black"><i class="bx bxs-moon"></i> Black</button>
+                        <button type="button" role="menuitem" data-theme-set="light"><i class="bx bx-sun"></i> Light</button>
+                    </div>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
+                <a href="#contact" class="btn btn-primary btn-sm header-cta">Hire Me</a>
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                    <i class="bx bx-menu"></i>
+                </button>
             </div>
+        </header>
+        <!-- ================= HERO ================= -->
+        <section class="home" id="home">
+            <div class="home-content">
+                <span class="hero-badge"><span class="dot"></span> Open to jobs &amp; freelance projects</span>
+                <h3 class="hero-hi">Hi, I'm</h3>
+                <h1>Md. Tajuddin</h1>
+                <h3 class="hero-role">
+                    <span class="text"></span>
+                </h3>
+                <p class="hero-desc" id="heroDesc">
+                    I develop secure, scalable web applications using <span class="hl">Python</span>,
+                    <span class="hl">Django</span> and <span class="hl">MySQL</span>, with clean code and role-based access.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="styles/CV/Md. Tajuddin_CV.pdf" class="btn btn-outline" download>
+                        <i class="bx bx-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>10+</strong><span>Projects</span></div>
+                    <div><strong>1</strong><span>IEEE Paper</span></div>
+                    <div><strong>3</strong><span>Published Datasets</span></div>
+                </div>
+                <div class="social-wrap">
+                    <span class="social-label">Find me on</span>
+                    <div class="social-links">
+                        <a href="https://www.fiverr.com/mdtajuddin248"
+                           target="_blank"
+                           rel="noopener"
+                           class="social-pill fiverr"
+                           aria-label="Fiverr">
+                            <span class="brand-icon">
+                                <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/fiverr.svg" alt=""
+                                     onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'fi'}))">
+                            </span><span>Fiverr</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/md-tajuddin-08134022b/"
+                           target="_blank"
+                           rel="noopener"
+                           class="social-pill linkedin"
+                           aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span>
+                        </a>
+                        <a href="https://wa.me/8801754713814"
+                           target="_blank"
+                           rel="noopener"
+                           class="social-pill whatsapp"
+                           aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+                        </a>
+                        <a href="https://www.facebook.com/mt.tajuddin.3/"
+                           target="_blank"
+                           rel="noopener"
+                           class="social-pill facebook"
+                           aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i><span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="home-img">
+                <div class="glow-circle">
+                    <!-- <img src="styles/img/Tajuddin.jpg" alt="Md. Tajuddin"> -->
+                    <!-- <img src="styles/img/tajuddin(3).jpg" alt="Md. Tajuddin"> -->
+                    <img src="styles/img/professional_pic3.jpg" alt="Md. Tajuddin">
+                </div>
+                <div class="float-tag tag-1"><i class="bx bxl-django"></i> Django</div>
+                <div class="float-tag tag-2"><i class="bx bx-data"></i> ERP Systems</div>
+            </div>
+        </section>
+        <!-- ================= ABOUT ================= -->
+        <section class="about section" id="about">
+            <div class="about-img" data-aos="fade-right">
+                <div class="about-photo">
+                    <div class="about-photo-frame">
+                        <!-- <img src="styles/img/tajuddin (2).jpg" alt="Md. Tajuddin working on a project"> -->
+                        <!-- <img src="styles/img/Md.Tajuddin.jpg" alt="Md. Tajuddin working on a project"> -->
+                        <img src="styles/img/Md.Tajuddin1.jpg" alt="Md. Tajuddin working on a project">
+                    </div>
 
-            <!-- Card-2 -->
-            <div class="service-box">
-                <img src="styles/services/flower_shop.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-layer-group"></i>
-                    <h3>Full Stack Web Development</h3>
+                    <!-- floating info cards -->
+                    <div class="photo-card photo-card-top">
+                        <span class="pc-icon"><i class="bx bxs-badge-check"></i></span>
+                        <div>
+                            <strong>Certified</strong>
+                            <small>Python-Django · 2026</small>
+                        </div>
+                    </div>
+                    <div class="photo-card photo-card-bottom">
+                        <span class="pc-icon"><i class="bx bx-briefcase-alt-2"></i></span>
+                        <div>
+                            <strong>Junior Software Engineer</strong>
+                            <small>Team Solutions Bangladesh</small>
+                        </div>
+                    </div>
+                    <span class="photo-dots" aria-hidden="true"></span>
+                </div>
+            </div>
+            <div class="about-text" data-aos="fade-left">
+                <span class="eyebrow">About Me</span>
+                <h2 class="title">Building ERP systems that <span>run real businesses</span></h2>
+                <p>
+                    I'm a <strong>Junior Software Engineer at Team Solutions Bangladesh</strong>, where I develop and
+                    maintain modules for the company's <strong>ERP system</strong> &mdash; including HR &amp; Payroll and
+                    Hotel Management &mdash; using Python, Django, MySQL, JavaScript and AJAX. My work covers role-based
+                    access control, AJAX-powered CRUD operations, automated workflows and reporting with the Django ORM.
+                </p>
+                <p>
+                    I joined the team after completing their 5-month <strong>&ldquo;Programming and Software Development
+                    (Python-Django)&rdquo;</strong> training &amp; internship program (April &ndash; August 2026), where I built
+                    a School Management System. I hold a <strong>B.Sc. in Computer Science &amp; Engineering</strong> from
+                    Southeast University, and alongside development I work on machine learning research &mdash; with a paper
+                    presented at IEEE COMPAS 2025 and three published datasets.
+                </p>
+                <ul class="about-info">
+                    <li><i class="bx bx-map"></i><span><b>Location:</b> Dhaka, Bangladesh</span></li>
+                    <li><i class="bx bx-briefcase"></i><span><b>Current:</b> Jr. Software Engineer, Team Solutions BD</span></li>
+                    <li><i class="bx bxs-graduation"></i><span><b>Education:</b> B.Sc. in CSE (Completed 2026)</span></li>
+                    <li><i class="bx bx-envelope"></i><span><b>Email:</b> mttajuddin01@gmail.com</span></li>
+                </ul>
+                <div class="hero-btns">
+                    <a href="styles/CV/Md. Tajuddin_CV.pdf" class="btn btn-primary" download>
+                        <i class="bx bx-download"></i> Download CV
+                    </a>
+                    <a href="#projects" class="btn btn-outline">See My Work</a>
+                </div>
+            </div>
+        </section>
+        <!-- ================= EXPERIENCE ================= -->
+        <section class="experience section" id="experience">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Journey</span>
+                <h2 class="title">Experience &amp; <span>Education</span></h2>
+            </div>
+            <div class="timeline">
+                <!-- Current job -->
+                <div class="tl-item is-current" data-aos="fade-up">
+                    <div class="tl-dot">
+                        <i class="bx bx-briefcase-alt-2"></i>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-top">
+                            <span class="tl-date">Sep 2026 – Present</span>
+                            <span class="tl-tag tag-live"><span class="dot"></span> Current</span>
+                        </div>
+                        <h3>Junior Software Engineer</h3>
+                        <h4>Team Solutions Bangladesh · Full-time</h4>
+                        <ul>
+                            <li>Develop and maintain ERP modules (HR &amp; Payroll, Hotel Management) using Python, Django,
+                                SQL, JavaScript and AJAX.</li>
+                            <li>Build role-based authentication, CRUD operations, reports and automated business workflows.</li>
+                            <li>Create responsive interfaces with HTML5, CSS3 and Bootstrap; collaborate with the team using Git/GitHub.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Training + Internship -->
+                <div class="tl-item" data-aos="fade-up">
+                    <div class="tl-dot">
+                        <i class="bx bx-award"></i>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-top">
+                            <span class="tl-date">Apr 2026 – Aug 2026 · 5 months</span>
+                            <span class="tl-tag tag-done"><i class="bx bx-check-circle"></i> Completed</span>
+                        </div>
+                        <h3>Software Development Trainee &amp; Intern <span class="nowrap">(Python-Django)</span></h3>
+                        <h4>Team Solutions Bangladesh · Training &amp; Internship Program</h4>
+                        <ul>
+                            <li>Completed the &ldquo;Programming and Software Development (Python-Django)&rdquo; program
+                                with a certificate of completion.</li>
+                            <li>Built a <strong>School / Student Management System</strong> as the internship project
+                                &mdash; students, teachers, staff, classes, subjects, departments and designations.</li>
+                            <li>Practised Django models, views, templates, AJAX CRUD, authentication and permissions in a
+                                real team environment.</li>
+                        </ul>
+
+                        <div class="cert-box">
+                            <button type="button" class="cert-thumb" data-cert-open="internship" aria-label="View certificate">
+                                <img src="styles/internship_certificate/team-solutions-certificate.jpg"
+                                     alt="Certificate of Completion – Team Solutions Bangladesh" loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </button>
+                            <div class="cert-info">
+                                <span class="cert-label"><i class="bx bxs-badge-check"></i> Certificate of Completion</span>
+                                <h5>Programming and Software Development <span class="nowrap">(Python-Django)</span></h5>
+                                <p>Issued by Team Solutions Bangladesh · 1 Apr 2026 – 31 Aug 2026</p>
+                                <div class="cert-actions">
+                                    <button type="button" class="btn btn-primary btn-sm" data-cert-open="internship">
+                                        <i class="bx bx-show"></i> View Certificate
+                                    </button>
+                                    <button type="button" class="btn btn-outline btn-sm" data-project-open="school">
+                                        <i class="bx bx-code-alt"></i> Internship Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research -->
+                <div class="tl-item" data-aos="fade-up">
+                    <div class="tl-dot">
+                        <i class="bx bx-book-reader"></i>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-top">
+                            <span class="tl-date">2025 – 2026</span>
+                            <span class="tl-tag tag-ieee"><i class="bx bx-microphone"></i> Presented · IEEE COMPAS 2025</span>
+                        </div>
+                        <h3>Machine Learning Research</h3>
+                        <h4>Southeast University, Dhaka · Undergraduate Research</h4>
+                        <ul>
+                            <li>Presented <strong>PneumoniaXAttnNet</strong> &mdash; an attention-driven Xception framework
+                                for pneumonia classification from chest X-rays with Explainable AI &mdash; at
+                                <strong>IEEE COMPAS 2025</strong>.</li>
+                            <li>Published <strong>3 image datasets</strong> on Mendeley Data for computer-vision research
+                                &mdash; cow breeds, street food and roadside crime CCTV.</li>
+                            <li>Built deep learning models with TensorFlow and Keras, using attention mechanisms and
+                                Explainable AI (XAI) to make predictions transparent.</li>
+                        </ul>
+
+                        <div class="cert-box">
+                            <button type="button" class="cert-thumb" data-cert-open="ieee" aria-label="View IEEE certificate">
+                                <img src="styles/research_certificate/IEEE_certificate.jpg"
+                                     alt="IEEE COMPAS 2025 – Certificate of Presentation" loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </button>
+                            <div class="cert-info">
+                                <span class="cert-label"><i class="bx bxs-badge-check"></i> Certificate of Presentation</span>
+                                <h5>PneumoniaXAttnNet: An Attention-Driven Xception Framework for Accurate Pneumonia
+                                    Classification with XAI</h5>
+                                <div class="paper-facts">
+                                    <span><i class="bx bx-hash"></i> Paper ID: 681</span>
+                                    <span><i class="bx bx-calendar"></i> 23–24 Oct 2025</span>
+                                    <span><i class="bx bx-map"></i> Islamic University, Kushtia</span>
+                                </div>
+                                <p>IEEE 2nd International Conference on Computing, Applications and Systems
+                                    (COMPAS 2025) · IEEE Computer Society, Bangladesh Chapter</p>
+                                <div class="cert-actions">
+                                    <button type="button" class="btn btn-primary btn-sm" data-cert-open="ieee">
+                                        <i class="bx bx-show"></i> View Certificate
+                                    </button>
+                                    <a href="https://www.researchgate.net/publication/400739445_PneumoniaXAttnNet_An_Attention-Driven_Xception_Framework_for_Accurate_Pneumonia_Classification_with_XAI"
+                                       class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                        <i class="bx bx-file"></i> Read Paper
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ds-box">
+                            <span class="cert-label ds-label"><span class="mendeley-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mendeley.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'M'}))"></span> Published Datasets · Mendeley Data</span>
+                            <div class="ds-grid">
+                                <div class="ds-card">
+                                    <button type="button" class="ds-thumb" data-cert-open="ds1" aria-label="View Bangladeshi Cow Breed Identification preview">
+                                        <img src="styles/dataset_pictures/picture1.png" alt="Bangladeshi Cow Breed Identification – sample images" loading="lazy">
+                                        <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                                        <span class="ds-num">01</span>
+                                    </button>
+                                    <div class="ds-info">
+                                        <h5>Bangladeshi Cow Breed Identification</h5>
+                                        <p>Image dataset for classifying Bangladeshi cow breeds with deep learning.</p>
+                                        <div class="paper-facts">
+                                            <span><i class="bx bx-calendar"></i> Oct 2025</span>
+                                            <span class="chip-mendeley"><span class="mendeley-icon sm"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mendeley.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'M'}))"></span> Mendeley Data</span>
+                                        </div>
+                                        <a href="https://data.mendeley.com/datasets/yd84s35d73/1" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                            <i class="bx bx-link-external"></i> View Dataset
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="ds-card">
+                                    <button type="button" class="ds-thumb" data-cert-open="ds2" aria-label="View Bangladeshi Street Food Dataset preview">
+                                        <img src="styles/dataset_pictures/picture2.png" alt="Bangladeshi Street Food Dataset – sample images" loading="lazy">
+                                        <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                                        <span class="ds-num">02</span>
+                                    </button>
+                                    <div class="ds-info">
+                                        <h5>Bangladeshi Street Food Dataset</h5>
+                                        <p>Image dataset of popular Bangladeshi street foods for food recognition.</p>
+                                        <div class="paper-facts">
+                                            <span><i class="bx bx-calendar"></i> Nov 2025</span>
+                                            <span class="chip-mendeley"><span class="mendeley-icon sm"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mendeley.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'M'}))"></span> Mendeley Data</span>
+                                        </div>
+                                        <a href="https://data.mendeley.com/datasets/pjkrx3kk8h/2" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                            <i class="bx bx-link-external"></i> View Dataset
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="ds-card">
+                                    <button type="button" class="ds-thumb" data-cert-open="ds3" aria-label="View RoadCrime-CCTV: Roadside Crime Detection preview">
+                                        <img src="styles/dataset_pictures/picture3.png" alt="RoadCrime-CCTV: Roadside Crime Detection – sample images" loading="lazy">
+                                        <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                                        <span class="ds-num">03</span>
+                                    </button>
+                                    <div class="ds-info">
+                                        <h5>RoadCrime-CCTV: Roadside Crime Detection</h5>
+                                        <p>CCTV image dataset for detecting roadside crime activities.</p>
+                                        <div class="paper-facts">
+                                            <span><i class="bx bx-calendar"></i> Jun 2026</span>
+                                            <span class="chip-mendeley"><span class="mendeley-icon sm"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mendeley.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'M'}))"></span> Mendeley Data</span>
+                                        </div>
+                                        <a href="https://data.mendeley.com/drafts/zck95d5zs7" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                            <i class="bx bx-link-external"></i> View Dataset
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="tl-item" data-aos="fade-up">
+                    <div class="tl-dot">
+                        <i class="bx bxs-graduation"></i>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-top">
+                            <span class="tl-date">Graduated 2026</span>
+                            <span class="tl-tag tag-done"><i class="bx bx-check-circle"></i> Completed</span>
+                        </div>
+                        <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+                        <h4>Southeast University, Dhaka</h4>
+                    </div>
+                </div>
+
+                <!-- Additional certifications -->
+                <div class="tl-item" data-aos="fade-up">
+                    <div class="tl-dot">
+                        <i class="bx bx-certification"></i>
+                    </div>
+                    <div class="tl-card">
+                        <div class="tl-top">
+                            <span class="tl-date">2021 – 2022</span>
+                            <span class="tl-tag tag-done"><i class="bx bx-check-circle"></i> Certified</span>
+                        </div>
+                        <h3>Professional Training &amp; Certifications</h3>
+                        <h4>Computer Applications · Graphic Design</h4>
+                        <ul>
+                            <li>Completed <strong>Computer Office Application</strong> under DITF&rsquo;s Technical Education
+                                Program with an <strong>A+</strong> grade.</li>
+                            <li>Completed a 3-month <strong>Graphic Design</strong> course at Digital IT Institute &mdash;
+                                a strong base for clean, user-friendly interface design.</li>
+                        </ul>
+
+                        <div class="ds-box">
+                            <span class="cert-label"><i class="bx bxs-badge-check"></i> Certificates</span>
+                            <div class="ds-grid two">
+                                <div class="ds-card">
+                                    <button type="button" class="ds-thumb cert-ratio" data-cert-open="comp" aria-label="View Computer Office Application certificate">
+                                        <img src="styles/others_certificate/computer_training_certificate.jpg" alt="Computer Office Application certificate – Md. Tajuddin" loading="lazy">
+                                        <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                                        <span class="ds-num">01</span>
+                                    </button>
+                                    <div class="ds-info">
+                                        <h5>Computer Office Application</h5>
+                                        <p><strong>Daffodil Information Technology Foundation (DITF)</strong><br>Technical Education Program · Al-Amin Computer &amp; Post E-Center</p>
+                                        <div class="paper-facts">
+                                            <span><i class="bx bx-calendar"></i> Jan – Jun 2021</span>
+                                            <span><i class="bx bx-medal"></i> Grade: A+</span>
+                                        </div>
+                                        <button type="button" class="btn btn-outline btn-sm" data-cert-open="comp">
+                                            <i class="bx bx-show"></i> View Certificate
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="ds-card">
+                                    <button type="button" class="ds-thumb cert-ratio" data-cert-open="gfx" aria-label="View Graphic Design (3 Months Course) certificate">
+                                        <img src="styles/others_certificate/graphics_design_certificate.jpg" alt="Graphic Design (3 Months Course) certificate – Md. Tajuddin" loading="lazy">
+                                        <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                                        <span class="ds-num">02</span>
+                                    </button>
+                                    <div class="ds-info">
+                                        <h5>Graphic Design (3 Months Course)</h5>
+                                        <p><strong>Digital IT Institute</strong><br>Institute of Computer Education · Certificate of Achievement</p>
+                                        <div class="paper-facts">
+                                            <span><i class="bx bx-calendar"></i> Issued Apr 2022</span>
+                                            <span><i class="bx bx-medal"></i> 3 Months</span>
+                                        </div>
+                                        <button type="button" class="btn btn-outline btn-sm" data-cert-open="gfx">
+                                            <i class="bx bx-show"></i> View Certificate
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= SERVICES ================= -->
+        <section class="services section" id="services">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">What I Do</span>
+                <h2 class="title">Services I <span>Offer</span></h2>
+                <p class="section-sub">Tell me about your business problem — I'll build the software for it.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card is-featured" data-aos="fade-up">
+                    <span class="service-num">01</span>
+                    <span class="service-badge"><i class="bx bxs-star"></i> Most requested</span>
+                    <div class="service-icon">
+                        <i class="bx bx-buildings"></i>
+                    </div>
+                    <h3>Custom Business Software</h3>
+                    <p>ERP, HR &amp; Payroll, Inventory, POS, Hotel and School management systems built around your workflow.</p>
                     <ul>
-                        <li>Frontend + Backend complete solution</li>
-                        <li>PHP & MySQL dynamic websites</li>
-                        <li>Login, Registration & CRUD system</li>
+                        <li>Role-based login &amp; permissions</li>
+                        <li>Reports, salary sheets &amp; invoices</li>
                         <li>Admin dashboard</li>
                     </ul>
+                    <div class="service-stack"><span>Django</span><span>MySQL</span><span>AJAX</span></div>
+                    <a href="#contact" class="service-link" data-service="ERP / Business Software">
+                        Get a quote <i class="bx bx-right-arrow-alt"></i>
+                    </a>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-3 -->
-            <div class="service-box">
-                <img src="styles/services/biker_zon.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-palette"></i>
-                    <h3>UI Design & Website Customization</h3>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="service-num">02</span>
+                    <div class="service-icon">
+                        <i class="bx bx-code-alt"></i>
+                    </div>
+                    <h3>Full-Stack Web Applications</h3>
+                    <p>Complete web apps with Django or PHP backend, MySQL database and a responsive frontend.</p>
                     <ul>
-                        <li>Existing website redesign & fixing</li>
-                        <li>Bug fixing (HTML, CSS, JavaScript)</li>
-                        <li>UI improvement & performance optimization</li>
+                        <li>Authentication &amp; CRUD</li>
+                        <li>AJAX / REST API integration</li>
+                        <li>E-commerce &amp; booking features</li>
                     </ul>
+                    <div class="service-stack"><span>Django</span><span>PHP</span><span>REST API</span></div>
+                    <a href="#contact" class="service-link" data-service="Full-Stack Web Application">
+                        Get a quote <i class="bx bx-right-arrow-alt"></i>
+                    </a>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-4 -->
-            <div class="service-box">
-                <img src="styles/services/play_game.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-palette"></i>
-                    <h3>UI Design & Website Customization</h3>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="service-num">03</span>
+                    <div class="service-icon">
+                        <i class="bx bx-devices"></i>
+                    </div>
+                    <h3>Business Websites</h3>
+                    <p>Fast, mobile-friendly websites and landing pages for shops, restaurants and companies.</p>
                     <ul>
-                        <li>Existing website redesign & fixing</li>
-                        <li>Bug fixing (HTML, CSS, JavaScript)</li>
-                        <li>UI improvement & performance optimization</li>
+                        <li>Responsive on every device</li>
+                        <li>Redesign &amp; bug fixing</li>
+                        <li>Deployment &amp; hosting setup</li>
                     </ul>
+                    <div class="service-stack"><span>HTML / CSS</span><span>Bootstrap</span><span>Tailwind</span></div>
+                    <a href="#contact" class="service-link" data-service="Business Website">
+                        Get a quote <i class="bx bx-right-arrow-alt"></i>
+                    </a>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-5 -->
-            <div class="service-box">
-                <img src="styles/services/phone_hunter.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-plug"></i>
-                    <h3>API Integration & Dynamic Features</h3>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <span class="service-num">04</span>
+                    <div class="service-icon">
+                        <i class="bx bx-brain"></i>
+                    </div>
+                    <h3>ML &amp; Research Support</h3>
+                    <p>Machine learning models, data analysis and research implementation with Python.</p>
                     <ul>
-                        <li>JSON-based API integration</li>
-                        <li>Dynamic data loading</li>
-                        <li>Search, filter & sorting system</li>
+                        <li>Prediction &amp; classification models</li>
+                        <li>Dataset preparation</li>
+                        <li>TensorFlow, Keras, Scikit-Learn</li>
                     </ul>
+                    <div class="service-stack"><span>Python</span><span>Pandas</span><span>XAI</span></div>
+                    <a href="#contact" class="service-link" data-service="ML / Research Support">
+                        Get a quote <i class="bx bx-right-arrow-alt"></i>
+                    </a>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
             </div>
-
-            <!-- Card-6 -->
-            <div class="service-box">
-                <img src="styles/services/pneumonia.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-brain"></i>
-                    <h3>Machine Learning & Data Science</h3>
-                    <ul>
-                        <li>Python-based ML projects</li>
-                        <li>Data analysis & prediction models</li>
-                        <li>Research-oriented ML & DL implementation</li>
-                    </ul>
+            <!-- Industry solutions -->
+            <div class="industries">
+                <div class="section-head industries-head" data-aos="fade-up">
+                    <span class="eyebrow">Industry Solutions</span>
+                    <h3 class="title">Software for <span>every kind of business</span></h3>
+                    <p class="section-sub">Every business works differently. Instead of ready-made software, I build a
+                        custom system around your workflow &mdash; with only the modules you actually need.</p>
                 </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-7 -->
-            <div class="service-box">
-                <img src="styles/services/dataset.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                    <h3>Academic & Research Support</h3>
-                    <ul>
-                        <li>ML/DL project implementation</li>
-                        <li>IEEE conference paper support</li>
-                        <li>Dataset preparation & analysis</li>
-                    </ul>
-                </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-8 -->
-            <div class="service-box">
-                <img src="styles/services/bird.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-gamepad"></i>
-                    <h3>Java & C/C++ Applications</h3>
-                    <ul>
-                        <li>Java desktop applications</li>
-                        <li>Basic game development</li>
-                        <li>C/C++ academic projects</li>
-                    </ul>
-                </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-9 -->
-            <div class="service-box">
-                <img src="styles/services/snack_game.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-solid fa-gamepad"></i>
-                    <h3>Java & C/C++ Applications</h3>
-                    <ul>
-                        <li>Java desktop applications</li>
-                        <li>Basic game development</li>
-                        <li>C/C++ academic projects</li>
-                    </ul>
-                </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-
-            <!-- Card-10 -->
-            <div class="service-box">
-                <img src="styles/services/github.png" alt="Frontend Development">
-                <div class="card-content">
-                    <i class="fa-brands fa-github"></i>
-                    <h3>Version Control & Deployment</h3>
-                    <ul>
-                        <li>GitHub repository setup</li>
-                        <li>Project documentation</li>
-                        <li>Live hosting (GitHub Pages)</li>
-                    </ul>
-                </div>
-                <a href="#" class="btn-box">Learn More</a>
-            </div>
-        </div>
-    </section>
-    <!-- Services Section Part End -->
-
-    <!-- Skills Section Part Start -->
-    <section class="main-container" id="Skills">
-        <h1 class="section-title main-title">
-            My <span>Skills</span>
-        </h1>
-        <div class="skills-container">
-            <!-- Technical Skills -->
-            <div class="skills-column">
-                <h2 class="section-title column-title">
-                    Technical <span>Skills</span>
-                </h2>
-                <div class="skills-list">
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-html5'></i>
-                            <span class="skill-name">HTML</span>
+                <div class="industries-grid">
+                <div class="industry-card" style="--c:#38bdf8" data-aos="fade-up" data-aos-delay="0">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bxs-school"></i></span>
+                        <div>
+                            <h4>School / College ERP</h4>
+                            <small>5 core modules</small>
                         </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:95%"></div>
+                    </div>
+                    <div class="industry-mods"><span>Admission &amp; Students</span><span>Attendance</span><span>Fees &amp; Accounts</span><span>Exams &amp; Results</span><span>Teacher Payroll</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a School / College ERP solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#f43f5e" data-aos="fade-up" data-aos-delay="80">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-plus-medical"></i></span>
+                        <div>
+                            <h4>Hospital / Clinic</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Patient Registration</span><span>Appointments</span><span>Bed &amp; Admission</span><span>Billing &amp; Pharmacy</span><span>Reports</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Hospital / Clinic solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#f59e0b" data-aos="fade-up" data-aos-delay="160">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-hotel"></i></span>
+                        <div>
+                            <h4>Hotel Management</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Bookings</span><span>Check-in / Check-out</span><span>Room Availability</span><span>Billing &amp; Payments</span><span>Housekeeping</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Hotel Management solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#fb923c" data-aos="fade-up" data-aos-delay="240">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-restaurant"></i></span>
+                        <div>
+                            <h4>Restaurant Management</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Menu &amp; Orders</span><span>Table Management</span><span>Kitchen Workflow</span><span>Inventory &amp; Purchase</span><span>Sales Reports</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Restaurant Management solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#22c55e" data-aos="fade-up" data-aos-delay="0">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bxs-bank"></i></span>
+                        <div>
+                            <h4>Banking / Financial</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Customer Accounts</span><span>Deposits &amp; Withdrawals</span><span>Transactions</span><span>Accounts</span><span>Reports</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Banking / Financial solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#a78bfa" data-aos="fade-up" data-aos-delay="80">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-shield-quarter"></i></span>
+                        <div>
+                            <h4>Insurance (Bima)</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Customers</span><span>Policy Management</span><span>Premium Records</span><span>Transactions</span><span>Reports</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Insurance (Bima) solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#00e5ff" data-aos="fade-up" data-aos-delay="160">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-buildings"></i></span>
+                        <div>
+                            <h4>Corporate ERP</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>HR &amp; Payroll</span><span>Attendance</span><span>Inventory</span><span>Purchase &amp; Sales</span><span>Role-based Access</span></div>
+                    <a href="#contact" class="industry-link" data-service="ERP / Business Software" data-msg="Hi Tajuddin, I'm interested in a Corporate ERP solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                <div class="industry-card" style="--c:#ec4899" data-aos="fade-up" data-aos-delay="240">
+                    <div class="industry-top">
+                        <span class="industry-icon"><i class="bx bx-cart"></i></span>
+                        <div>
+                            <h4>E-commerce</h4>
+                            <small>5 core modules</small>
+                        </div>
+                    </div>
+                    <div class="industry-mods"><span>Products</span><span>Cart &amp; Orders</span><span>Payment Integration</span><span>Inventory</span><span>Admin Dashboard</span></div>
+                    <a href="#contact" class="industry-link" data-service="Full-Stack Web Application" data-msg="Hi Tajuddin, I'm interested in a E-commerce solution for my business.">
+                        Discuss this solution <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+            <!-- How I work -->
+            <div class="process" data-aos="fade-up">
+                <div class="process-head">
+                    <span class="eyebrow">How I Work</span>
+                    <h3>A simple, transparent <span>4-step process</span></h3>
+                </div>
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-icon"><i class="bx bx-conversation"></i><span>01</span></div>
+                        <h4>Discuss</h4>
+                        <p>We talk about your needs and goals.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="bx bx-list-check"></i><span>02</span></div>
+                        <h4>Plan</h4>
+                        <p>Clear features, timeline and price.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="bx bx-code-block"></i><span>03</span></div>
+                        <h4>Build</h4>
+                        <p>Regular updates while I develop.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="bx bx-rocket"></i><span>04</span></div>
+                        <h4>Deliver &amp; Support</h4>
+                        <p>Deployment, handover and fixes.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Call to action -->
+            <div class="services-cta" data-aos="fade-up">
+                <span class="services-cta-icon"><i class="bx bx-rocket"></i></span>
+                <div class="services-cta-text">
+                    <h3>Still running your business on Excel or paper?</h3>
+                    <p>Share your requirements and I'll get back to you with a clear scope, timeline and quotation.</p>
+                    <ul class="cta-perks">
+                        <li><i class="bx bx-check-circle"></i> Free consultation</li>
+                        <li><i class="bx bx-time-five"></i> Reply within 24 hours</li>
+                        <li><i class="bx bx-customize"></i> Built around your workflow</li>
+                    </ul>
+                </div>
+                <div class="services-cta-btns">
+                    <a href="#contact" class="btn btn-primary"><i class="bx bx-paper-plane"></i> Get a Free Quote</a>
+                    <a href="https://wa.me/8801754713814" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="bx bxl-whatsapp"></i> WhatsApp Me
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- ================= SKILLS ================= -->
+        <section class="skills section" id="skills">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Tech Stack</span>
+                <h2 class="title">Tools I <span>Work With</span></h2>
+            </div>
+            <div class="skills-legend" data-aos="fade-up">
+                <span><i class="legend-dot"></i> Used daily at work</span>
+                <span class="legend-sep"></span>
+                <span><i class="bx bx-check-shield"></i> Production ERP stack: Python · Django · MySQL · AJAX</span>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="skill-card-head">
+                        <span class="skill-card-icon"><i class="bx bx-server"></i></span>
+                        <div>
+                            <h3>Backend</h3>
+                            <p>Server-side logic &amp; languages</p>
+                        </div>
+                        <span class="skill-count">6 tools</span>
+                    </div>
+                    <div class="tools-grid">
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" loading="lazy" data-fb="bxl-python" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Python</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="" loading="lazy" data-fb="bxl-django" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Django</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><i class="bx bx-transfer-alt"></i></span>
+                            <span class="tool-name">REST API</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="" loading="lazy" data-fb="bxl-php" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">PHP</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" loading="lazy" data-fb="bxl-java" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Java</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy" data-fb="bx-code" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">C / C++</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-card-head">
+                        <span class="skill-card-icon"><i class="bx bx-layout"></i></span>
+                        <div>
+                            <h3>Frontend</h3>
+                            <p>Responsive, user-friendly interfaces</p>
+                        </div>
+                        <span class="skill-count">7 tools</span>
+                    </div>
+                    <div class="tools-grid">
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="" loading="lazy" data-fb="bxl-html5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">HTML5</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" loading="lazy" data-fb="bxl-css3" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">CSS3</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" loading="lazy" data-fb="bxl-javascript" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">JavaScript</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" alt="" loading="lazy" data-fb="bx-transfer" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">AJAX / jQuery</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="" loading="lazy" data-fb="bxl-bootstrap" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Bootstrap</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="" loading="lazy" data-fb="bxl-tailwind-css" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Tailwind</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" loading="lazy" data-fb="bxl-react" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">React</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-card-head">
+                        <span class="skill-card-icon"><i class="bx bx-data"></i></span>
+                        <div>
+                            <h3>Database &amp; Tools</h3>
+                            <p>Data storage, versioning &amp; workflow</p>
+                        </div>
+                        <span class="skill-count">5 tools</span>
+                    </div>
+                    <div class="tools-grid">
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="" loading="lazy" data-fb="bx-data" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">MySQL</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="" loading="lazy" data-fb="bx-data" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">SQL Server</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" loading="lazy" data-fb="bxl-git" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Git</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="" loading="lazy" data-fb="bxl-github" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">GitHub</span>
+                        </div>
+                        <div class="tool core" title="Used daily at work">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" loading="lazy" data-fb="bxl-visual-studio" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-card-head">
+                        <span class="skill-card-icon"><i class="bx bx-brain"></i></span>
+                        <div>
+                            <h3>Machine Learning</h3>
+                            <p>Models, data analysis &amp; research</p>
+                        </div>
+                        <span class="skill-count">5 tools</span>
+                    </div>
+                    <div class="tools-grid">
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="" loading="lazy" data-fb="bx-brain" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">TensorFlow</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" alt="" loading="lazy" data-fb="bx-brain" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Keras</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="" loading="lazy" data-fb="bx-line-chart" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Scikit-Learn</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="" loading="lazy" data-fb="bx-table" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bx '+this.dataset.fb}))"></span>
+                            <span class="tool-name">Pandas</span>
+                        </div>
+                        <div class="tool">
+                            <span class="tool-logo"><i class="bx bx-bulb"></i></span>
+                            <span class="tool-name">Explainable AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= PROJECTS ================= -->
+        <section class="projects section" id="projects">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Portfolio</span>
+                <h2 class="title">Featured <span>Projects</span></h2>
+            </div>
+            <div class="filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="django">Python / Django</button>
+                <button class="filter-btn" data-filter="php">PHP</button>
+                <button class="filter-btn" data-filter="js">JavaScript</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="other">Other</button>
+            </div>
+            <div class="projects-grid">
+                <!-- ERP: featured -->
+                <article class="project-card featured" data-cat="django" data-aos="zoom-in">
+                    <div class="project-thumb placeholder">
+                        <!-- TODO: replace with ERP screenshot: <img src="styles/img/projects/erp.png" alt="ERP"> -->
+                        <i class="bx bx-buildings"></i>
+                        <span class="badge">Featured</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>ERP System — HR &amp; Payroll, Hotel Management</h3>
+                        <p>
+                            A modular ERP with role-based access control, employee salary setup, monthly salary sheets,
+                            AJAX-powered CRUD and optimized reporting using Django ORM and MySQL.
+                        </p>
+                        <div class="tags">
+                            <span>Django</span><span>MySQL</span><span>AJAX</span><span>Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="bx bx-play-circle"></i> Live Demo</a>
+                            <a href="#" class="btn btn-outline btn-sm"><i class="bx bxl-github"></i> Code</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-cat="django" data-aos="zoom-in">
+                    <div class="project-thumb placeholder">
+                        <i class="bx bxs-school"></i>
+                        <span class="badge badge-intern">Internship Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>School / Student Management System</h3>
+                        <p>Built during my internship at Team Solutions Bangladesh. Manages students, teachers, staff,
+                            classes, subjects, departments and designations with AJAX CRUD and role-based permissions.</p>
+                        <div class="tags">
+                            <span>Django</span><span>AJAX</span><span>jQuery</span><span>Bootstrap 5</span><span>SQLite</span>
+                        </div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="school">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.school.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="school" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Coffee Shop: details popup (content is in script/main.js → projectData.coffee) -->
+                <article class="project-card" data-cat="php" data-aos="zoom-in">
+                    <!-- whole picture shown (no cropping) in a browser-style frame; click = open details -->
+                    <div class="project-thumb shot" data-project-open="coffee" role="button" tabindex="0"
+                         aria-label="View Coffee Shop Management details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>coffee-shop / home</b></span>
+                        <span class="shot-img">
+                            <img src="styles/php_projects/coffeeshop_mgt_img/picture1.png"
+                                 alt="Coffee Shop Management – home page"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">University Lab Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Coffee Shop Management</h3>
+                        <p>Shop management system with authentication and digital menu management.</p>
+                        <div class="tags"><span>PHP OOP</span><span>MySQL</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="coffee">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.coffee.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="coffee" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- MangoMart: details popup (content is in script/main.js → projectData.mango) -->
+                <article class="project-card" data-cat="php" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="mango" role="button" tabindex="0"
+                         aria-label="View MangoMart E-commerce details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>mangomart / home</b></span>
+                        <span class="shot-img">
+                            <img src="styles/php_projects/mangomart_e_Comarce_img/picture1.png"
+                                 alt="MangoMart E-commerce – home page"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">E-commerce Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>MangoMart — E-commerce</h3>
+                        <p>Online store for premium Bangladeshi mangoes with product catalog, shopping cart, login and a PHP + MySQL backend.</p>
+                        <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="mango">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.mango.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="mango" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- BuzzBuy: details popup (content is in script/main.js → projectData.buzzbuy) -->
+                <article class="project-card" data-cat="php" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="buzzbuy" role="button" tabindex="0"
+                         aria-label="View BuzzBuy E-commerce details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>buzzbuy / home</b></span>
+                        <span class="shot-img">
+                            <img src="styles/php_projects/buzzbye_e_comarche_img/picture1.png"
+                                 alt="BuzzBuy E-commerce – home page"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">E-commerce Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>BuzzBuy — E-commerce</h3>
+                        <p>Fashion &amp; lifestyle store with product filters, live search, cart, blog and an admin panel on a PHP + MySQL backend.</p>
+                        <div class="tags"><span>PHP OOP</span><span>MySQL</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="buzzbuy">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.buzzbuy.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="buzzbuy" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Book Shop: details popup (content is in script/main.js → projectData.bookshop) -->
+                <article class="project-card" data-cat="js" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="bookshop" role="button" tabindex="0"
+                         aria-label="View Book Shop Management details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>book-shop / react spa</b></span>
+                        <span class="shot-img">
+                            <img src="styles/javascript_projects/Book-Shop-Portfolio-Images/01-Cover.png"
+                                 alt="Book Shop Management – React single-page app"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">React SPA</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Book Shop Management</h3>
+                        <p>Single-page React app for an online book store, with customer and admin roles, PDF reading with saved progress, cart, checkout and sales analytics.</p>
+                        <div class="tags"><span>React</span><span>IndexedDB</span><span>Tailwind CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="bookshop">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <a href="https://tajuddin20424.github.io/book_shop_Projects/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                <i class="bx bx-play-circle"></i> Live Demo
+                            </a>
+                            <!-- GitHub link is set in script/main.js → projectData.bookshop.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="bookshop" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Phone Hunter: details popup (content is in script/main.js → projectData.phone) -->
+                <article class="project-card" data-cat="js" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="phone" role="button" tabindex="0"
+                         aria-label="View Phone Hunter details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>phone-hunter / github pages</b></span>
+                        <span class="shot-img">
+                            <img src="styles/javascript_projects/phone-hunter-images/01-Cover.png"
+                                 alt="Phone Hunter – smartphone search app"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Live Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Phone Hunter</h3>
+                        <p>Smartphone search app with live REST API data, brand filters, sorting, skeleton loading and a detailed product modal.</p>
+                        <div class="tags"><span>JavaScript</span><span>REST API</span><span>Tailwind CSS</span><span>Responsive</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="phone">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <a href="https://tajuddin20424.github.io/phone-hunter-api/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                <i class="bx bx-play-circle"></i> Live Demo
+                            </a>
+                            <!-- GitHub link is set in script/main.js → projectData.phone.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="phone" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- PH Tube: details popup (content is in script/main.js → projectData.phtube) -->
+                <article class="project-card" data-cat="js" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="phtube" role="button" tabindex="0"
+                         aria-label="View PH Tube details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>ph-tube / github pages</b></span>
+                        <span class="shot-img">
+                            <img src="styles/javascript_projects/PH-Tube-Portfolio-Images/01-Cover.png"
+                                 alt="PH Tube – video browsing app"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Live Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>PH Tube</h3>
+                        <p>Video browsing app with category filters, live search, sort by views and an in-page video player, built on a REST API.</p>
+                        <div class="tags"><span>JavaScript</span><span>REST API</span><span>Tailwind CSS</span><span>Responsive</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="phtube">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <a href="https://tajuddin20424.github.io/ph-tube-resources/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                <i class="bx bx-play-circle"></i> Live Demo
+                            </a>
+                            <!-- GitHub link is set in script/main.js → projectData.phtube.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="phtube" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Geometry Genius: details popup (content is in script/main.js → projectData.geometry) -->
+                <article class="project-card" data-cat="js" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="geometry" role="button" tabindex="0"
+                         aria-label="View Geometry Genius details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>geometry-genius / github pages</b></span>
+                        <span class="shot-img">
+                            <img src="styles/javascript_projects/Geometry-Genius-Portfolio-Images/01-Cover.png"
+                                 alt="Geometry Genius – area calculator"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Live Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Geometry Genius</h3>
+                        <p>Area calculator for six shapes with labelled diagrams, step-by-step working, input validation and a saved calculation history.</p>
+                        <div class="tags"><span>JavaScript</span><span>Tailwind CSS</span><span>localStorage</span><span>Responsive</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="geometry">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <a href="https://tajuddin20424.github.io/geometry-genius-resources/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                <i class="bx bx-play-circle"></i> Live Demo
+                            </a>
+                            <!-- GitHub link is set in script/main.js → projectData.geometry.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="geometry" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Potato Price Prediction: details popup (content is in script/main.js → projectData.potato) -->
+                <article class="project-card" data-cat="ml" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="potato" role="button" tabindex="0"
+                         aria-label="View Potato Price Prediction details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>potato-price / colab</b></span>
+                        <span class="shot-img">
+                            <img src="styles/machine_learning_projects/Potato-Price-Prediction-Images/01-Model-Architecture.png"
+                                 alt="Potato Price Prediction – model architecture"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">ML Learning Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Potato Price Prediction</h3>
+                        <p>Regression model that predicts potato market prices.</p>
+                        <div class="tags"><span>TensorFlow</span><span>Scikit-Learn</span><span>Pandas</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="potato">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- Colab link is set in script/main.js → projectData.potato.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="potato" target="_blank" rel="noopener">
+                                <svg class="colab-logo" viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" style="vertical-align:-0.25em;flex-shrink:0"><circle cx="15.5" cy="12" r="5" fill="none" stroke="#E8710A" stroke-width="3"/><path d="M12 8.2A5 5 0 1 0 12 15.8" fill="none" stroke="#F9AB00" stroke-width="3" stroke-linecap="round"/></svg> Colab
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Heart Failure Prediction: details popup (content is in script/main.js → projectData.heart) -->
+                <article class="project-card" data-cat="ml" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="heart" role="button" tabindex="0"
+                         aria-label="View Heart Failure Prediction details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>heart-failure / colab</b></span>
+                        <span class="shot-img">
+                            <img src="styles/machine_learning_projects/Heart-Failure-Prediction-Images/01-Model-Architecture.png"
+                                 alt="Heart Failure Prediction – ANN model architecture"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Deep Learning Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Heart Failure Prediction</h3>
+                        <p>Artificial Neural Network that predicts the death risk of heart-failure patients from 12 clinical features.</p>
+                        <div class="tags"><span>TensorFlow</span><span>Keras</span><span>Scikit-Learn</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="heart">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- Colab link is set in script/main.js → projectData.heart.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="heart" target="_blank" rel="noopener">
+                                <svg class="colab-logo" viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" style="vertical-align:-0.25em;flex-shrink:0"><circle cx="15.5" cy="12" r="5" fill="none" stroke="#E8710A" stroke-width="3"/><path d="M12 8.2A5 5 0 1 0 12 15.8" fill="none" stroke="#F9AB00" stroke-width="3" stroke-linecap="round"/></svg> Colab
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Snake Game: details popup (content is in script/main.js → projectData.snake) -->
+                <article class="project-card" data-cat="other" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="snake" role="button" tabindex="0"
+                         aria-label="View Snake Game details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>snake-game / java swing</b></span>
+                        <span class="shot-img">
+                            <img src="styles/others_projects/snake_game_img/01-Game-Start.png"
+                                 alt="Snake Game – game start screen"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Java Desktop Game</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Snake Game</h3>
+                        <p>2D desktop game with real-time gameplay, collision detection and score tracking.</p>
+                        <div class="tags"><span>Java</span><span>Swing / AWT</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="snake">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.snake.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="snake" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Arduino Bluetooth Car: details popup (content is in script/main.js → projectData.arduino) -->
+                <article class="project-card" data-cat="other" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="arduino" role="button" tabindex="0"
+                         aria-label="View Arduino Bluetooth Car details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>arduino-car / hc-05</b></span>
+                        <span class="shot-img">
+                            <img src="styles/others_projects/arduino_bluetooth_bontrolled-car_img/Picture1.png"
+                                 alt="Arduino Bluetooth Controlled Car"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">IoT / Embedded</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Arduino Bluetooth Car</h3>
+                        <p>Robotic car controlled wirelessly from a smartphone with real-time motor control.</p>
+                        <div class="tags"><span>Arduino</span><span>C++</span><span>HC-05</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="arduino">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.arduino.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="arduino" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Playfair Cipher: details popup (content is in script/main.js → projectData.playfair) -->
+                <article class="project-card" data-cat="other" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="playfair" role="button" tabindex="0"
+                         aria-label="View Playfair Cipher details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>playfair-cipher / colab</b></span>
+                        <span class="shot-img">
+                            <img src="styles/others_projects/Playfair-Cipher-Images/01-Cover.png"
+                                 alt="Playfair Cipher – 5×5 key grid and encryption example"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Cryptography Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Playfair Cipher</h3>
+                        <p>Python class that encrypts and decrypts text with the classical Playfair cipher using a 5×5 key grid.</p>
+                        <div class="tags"><span>Python</span><span>Cryptography</span><span>OOP</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="playfair">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- Colab link is set in script/main.js → projectData.playfair.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="playfair" target="_blank" rel="noopener">
+                                <svg class="colab-logo" viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" style="vertical-align:-0.25em;flex-shrink:0"><circle cx="15.5" cy="12" r="5" fill="none" stroke="#E8710A" stroke-width="3"/><path d="M12 8.2A5 5 0 1 0 12 15.8" fill="none" stroke="#F9AB00" stroke-width="3" stroke-linecap="round"/></svg> Colab
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- DES Encryption: details popup (content is in script/main.js → projectData.des) -->
+                <article class="project-card" data-cat="other" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="des" role="button" tabindex="0"
+                         aria-label="View DES Encryption details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>des-encryption / colab</b></span>
+                        <span class="shot-img">
+                            <img src="styles/others_projects/DES-Encryption-Images/01-Cover.png"
+                                 alt="DES Encryption &amp; Decryption – plaintext, key and ciphertext"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">Cryptography Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>DES Encryption &amp; Decryption</h3>
+                        <p>Data Encryption Standard built from scratch in pure Python, with a 16-round Feistel network and S-boxes.</p>
+                        <div class="tags"><span>Python</span><span>Cryptography</span><span>DES</span><span>OOP</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="des">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- Colab link is set in script/main.js → projectData.des.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="des" target="_blank" rel="noopener">
+                                <svg class="colab-logo" viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" style="vertical-align:-0.25em;flex-shrink:0"><circle cx="15.5" cy="12" r="5" fill="none" stroke="#E8710A" stroke-width="3"/><path d="M12 8.2A5 5 0 1 0 12 15.8" fill="none" stroke="#F9AB00" stroke-width="3" stroke-linecap="round"/></svg> Colab
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <!-- Frontend projects (FlowerShop card + landing pages) -->
+            <div class="practice">
+                <h3 class="practice-title" data-aos="fade-up">Frontend <span>Projects</span></h3>
+                <p class="section-sub" data-aos="fade-up" style="text-align:center;max-width:700px;margin:-14px auto 34px">
+                    Responsive websites and interactive interfaces built with HTML, CSS, JavaScript, Bootstrap and Tailwind.
+                </p>
+                <div class="projects-grid" style="margin-bottom:26px">
+                    <!-- FlowerShop: details popup (content is in script/main.js → projectData.flower) -->
+                    <article class="project-card" data-cat="js" data-aos="zoom-in">
+                        <div class="project-thumb shot" data-project-open="flower" role="button" tabindex="0"
+                             aria-label="View FlowerShop details">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>flower-shop / github pages</b></span>
+                            <span class="shot-img">
+                                <img src="styles/frontend_projects_img/FlowerShop-Portfolio-Images/01-Cover.png"
+                                     alt="FlowerShop – online flower store"
+                                     loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </span>
+                            <span class="badge badge-intern">Live Website</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>FlowerShop – Online Flower Store</h3>
+                            <p>A responsive flower shop with a working cart, wishlist, category filter, deal countdown and newsletter signup.</p>
+                            <div class="tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>localStorage</span><span>Responsive</span></div>
+                            <div class="project-links">
+                                <button type="button" class="btn btn-primary btn-sm" data-project-open="flower">
+                                    <i class="bx bx-detail"></i> View Details
+                                </button>
+                                <a href="https://tajuddin20424.github.io/flower-shop-assignment/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                    <i class="bx bx-play-circle"></i> Live Demo
+                                </a>
+                                <!-- GitHub link is set in script/main.js → projectData.flower.github -->
+                                <a href="#" class="btn btn-outline btn-sm" data-project-github="flower" target="_blank" rel="noopener">
+                                    <i class="bx bxl-github"></i> Code
+                                </a>
                             </div>
-                            <span class="progress-percent">95%</span>
                         </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-css3'></i>
-                            <span class="skill-name">CSS</span>
+                    </article>
+                    <!-- Penguin Fashion: details popup (content is in script/main.js → projectData.penguin) -->
+                    <article class="project-card" data-cat="js" data-aos="zoom-in">
+                        <div class="project-thumb shot" data-project-open="penguin" role="button" tabindex="0"
+                             aria-label="View Penguin Fashion details">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>penguin-fashion / github pages</b></span>
+                            <span class="shot-img">
+                                <img src="styles/frontend_projects_img/Penguin-Fashion-Portfolio-Images/01-Cover.png"
+                                     alt="Penguin Fashion – winter jacket store"
+                                     loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </span>
+                            <span class="badge badge-intern">Live Website</span>
                         </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:95%"></div>
+                        <div class="project-body">
+                            <h3>Penguin Fashion – Winter Jacket Store</h3>
+                            <p>A responsive winter fashion store with collections, size selection, quick view, a free-shipping cart and a wishlist.</p>
+                            <div class="tags"><span>Tailwind CSS</span><span>JavaScript</span><span>localStorage</span><span>Responsive</span></div>
+                            <div class="project-links">
+                                <button type="button" class="btn btn-primary btn-sm" data-project-open="penguin">
+                                    <i class="bx bx-detail"></i> View Details
+                                </button>
+                                <a href="https://tajuddin20424.github.io/penguin-fashion-using-tailwind/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                    <i class="bx bx-play-circle"></i> Live Demo
+                                </a>
+                                <!-- GitHub link is set in script/main.js → projectData.penguin.github -->
+                                <a href="#" class="btn btn-outline btn-sm" data-project-github="penguin" target="_blank" rel="noopener">
+                                    <i class="bx bxl-github"></i> Code
+                                </a>
                             </div>
-                            <span class="progress-percent">95%</span>
                         </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-javascript'></i>
-                            <span class="skill-name">JavaScript</span>
+                    </article>
+                    <!-- Abacus Convention Center: details popup (content is in script/main.js → projectData.convention) -->
+                    <article class="project-card" data-cat="js" data-aos="zoom-in">
+                        <div class="project-thumb shot" data-project-open="convention" role="button" tabindex="0"
+                             aria-label="View Abacus Convention Center details">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>convention-center / github pages</b></span>
+                            <span class="shot-img">
+                                <img src="styles/frontend_projects_img/Convention-Center-Portfolio-Images/01-Cover.png"
+                                     alt="Abacus Convention Center – event venue website"
+                                     loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </span>
+                            <span class="badge badge-intern">Live Website</span>
                         </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:85%"></div>
+                        <div class="project-body">
+                            <h3>Abacus Convention Center – Event Venue Website</h3>
+                            <p>A responsive event venue website with a hero carousel, pricing packages and an online booking form with a live cost estimate.</p>
+                            <div class="tags"><span>Bootstrap 5</span><span>JavaScript</span><span>Responsive</span><span>Form Validation</span></div>
+                            <div class="project-links">
+                                <button type="button" class="btn btn-primary btn-sm" data-project-open="convention">
+                                    <i class="bx bx-detail"></i> View Details
+                                </button>
+                                <a href="https://tajuddin20424.github.io/convention-center/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                    <i class="bx bx-play-circle"></i> Live Demo
+                                </a>
+                                <!-- GitHub link is set in script/main.js → projectData.convention.github -->
+                                <a href="#" class="btn btn-outline btn-sm" data-project-github="convention" target="_blank" rel="noopener">
+                                    <i class="bx bxl-github"></i> Code
+                                </a>
                             </div>
-                            <span class="progress-percent">85%</span>
                         </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-python'></i>
-                            <span class="skill-name">Python</span>
+                    </article>
+                    <!-- The Tea House: details popup (content is in script/main.js → projectData.teahouse) -->
+                    <article class="project-card" data-cat="js" data-aos="zoom-in">
+                        <div class="project-thumb shot" data-project-open="teahouse" role="button" tabindex="0"
+                             aria-label="View The Tea House details">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>tea-house / github pages</b></span>
+                            <span class="shot-img">
+                                <img src="styles/frontend_projects_img/Tea-House-Portfolio-Images/01-Cover.png"
+                                     alt="The Tea House – tea shop and online ordering"
+                                     loading="lazy">
+                                <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            </span>
+                            <span class="badge badge-intern">Live Website</span>
                         </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:85%"></div>
+                        <div class="project-body">
+                            <h3>The Tea House – Tea Shop &amp; Online Ordering</h3>
+                            <p>A responsive tea shop where customers build their own drink and order for pickup or delivery.</p>
+                            <div class="tags"><span>Tailwind CSS</span><span>JavaScript</span><span>localStorage</span><span>Responsive</span></div>
+                            <div class="project-links">
+                                <button type="button" class="btn btn-primary btn-sm" data-project-open="teahouse">
+                                    <i class="bx bx-detail"></i> View Details
+                                </button>
+                                <a href="https://tajuddin20424.github.io/tea-house-with-daisyui/" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                                    <i class="bx bx-play-circle"></i> Live Demo
+                                </a>
+                                <!-- GitHub link is set in script/main.js → projectData.teahouse.github -->
+                                <a href="#" class="btn btn-outline btn-sm" data-project-github="teahouse" target="_blank" rel="noopener">
+                                    <i class="bx bxl-github"></i> Code
+                                </a>
                             </div>
-                            <span class="progress-percent">85%</span>
                         </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-react'></i>
-                            <span class="skill-name">React</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:65%"></div>
-                            </div>
-                            <span class="progress-percent">65%</span>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <i class='bx bxl-php'></i>
-                            <span class="skill-name">PHP</span>
-                        </div>
-                        <div class="progress-container">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="--level:75%"></div>
-                            </div>
-                            <span class="progress-percent">75%</span>
-                        </div>
-                    </div>
+                    </article>
                 </div>
-            </div>
-
-            <!-- Professional Skills -->
-            <div class="skills-column">
-                <h2 class="section-title column-title">
-                    Professional <span>Skills</span>
-                </h2>
-                <div class="radial-skills-grid">
-                    <div class="radial-skill">
-                        <div class="radial-container">
-                            <svg viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" class="radial-bg"></circle>
-                                <circle cx="50" cy="50" r="45" class="radial-progress r1"></circle>
-                            </svg>
-                            <div class="radial-percent">80%</div>
-                        </div>
-                        <div class="radial-label">Creativity</div>
-                    </div>
-                    <div class="radial-skill">
-                        <div class="radial-container">
-                            <svg viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" class="radial-bg"></circle>
-                                <circle cx="50" cy="50" r="45" class="radial-progress r2"></circle>
-                            </svg>
-                            <div class="radial-percent">75%</div>
-                        </div>
-                        <div class="radial-label">Communication</div>
-                    </div>
-                    <div class="radial-skill">
-                        <div class="radial-container">
-                            <svg viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" class="radial-bg"></circle>
-                                <circle cx="50" cy="50" r="45" class="radial-progress r3"></circle>
-                            </svg>
-                            <div class="radial-percent">85%</div>
-                        </div>
-                        <div class="radial-label">Problem Solving</div>
-                    </div>
-                    <div class="radial-skill">
-                        <div class="radial-container">
-                            <svg viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" class="radial-bg"></circle>
-                                <circle cx="50" cy="50" r="45" class="radial-progress r4"></circle>
-                            </svg>
-                            <div class="radial-percent">75%</div>
-                        </div>
-                        <div class="radial-label">Teamwork</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Skills Section Part End -->
-
-    <!-- Latest Project section part start -->
-    <section id="latest-projects">
-        <div id="portfolio" id="project">
-            <div class="main-text" id="project">
-                <h2>Latest <span>Projects</span></h2>
-                <div class="portfolio-content">
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/Penguin Fashion_1.png" alt="">
-                        <div class="layer">
+                <div class="practice-grid">
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/Penguin Fashion_1.png"
+                             alt="Penguin Fashion"
+                             loading="lazy">
+                        <div class="practice-layer">
                             <h5>Penguin Fashion</h5>
-                            <p>Penguin Fashion is a responsive e-commerce landing page built with HTML and Tailwind
-                                CSS. It features a clean, modern UI for showcasing men's and women's winter jackets,
-                                highlighting strong front-end design and responsive layout skills.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                            <span>HTML · Tailwind</span>
                         </div>
-                    </div>
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/Convention Center_2.png" alt="">
-                        <div class="layer">
+                    </a>
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/Convention Center_2.png"
+                             alt="Convention Center"
+                             loading="lazy">
+                        <div class="practice-layer">
                             <h5>Convention Center</h5>
-                            <p>Abacus Convention Center is a responsive event management and booking website built using
-                                HTML, CSS, and Bootstrap. It features a modern layout with a hero carousel, service
-                                packages, client testimonials, FAQs, and a clean UI designed to showcase event services
-                                and pricing effectively.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                            <span>HTML · Bootstrap</span>
                         </div>
-                    </div>
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/Tea House_3.png" alt="">
-                        <div class="layer">
+                    </a>
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/Tea House_3.png"
+                             alt="Tea House"
+                             loading="lazy">
+                        <div class="practice-layer">
                             <h5>Tea House</h5>
-                            <p>Tea House is a responsive and visually engaging landing page built using HTML, Tailwind
-                                CSS, and DaisyUI. It showcases featured tea products, customer testimonials, and news
-                                sections with a modern layout, gradient styling, and clean typography, highlighting
-                                strong front-end design and responsive UI skills.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                            <span>Tailwind · DaisyUI</span>
                         </div>
-                    </div>
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/Geometry Genius_4.png" alt="">
-                        <div class="layer">
-                            <h5>Geometry Genius Resources</h5>
-                            <p>Geometry Genius is an interactive geometry calculator web app built with HTML, Tailwind
-                                CSS, and DaisyUI. It allows users to calculate the areas of various shapes (Triangle,
-                                Rectangle, Parallelogram, Rhombus, Pentagon, and Ellipse) through a clean card-based UI
-                                and JavaScript-powered real-time calculations, demonstrating strong DOM manipulation and
-                                front-end logic skills.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                    </a>
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/Geometry Genius_4.png"
+                             alt="Geometry Genius"
+                             loading="lazy">
+                        <div class="practice-layer">
+                            <h5>Geometry Genius</h5>
+                            <span>JavaScript · DOM</span>
                         </div>
-                    </div>
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/PH Tube Resources_5.png" alt="">
-                        <div class="layer">
-                            <h5>PH Tube Resources</h5>
-                            <p>PH-TUBE is a responsive video browsing web application built with HTML, Tailwind CSS, and
-                                DaisyUI, featuring category-based video filtering, search functionality, sorting
-                                options, and dynamic video loading using JavaScript and API integration. It demonstrates
-                                modern UI design, modal handling, and interactive front-end development skills.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                    </a>
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/PH Tube Resources_5.png"
+                             alt="PH Tube"
+                             loading="lazy">
+                        <div class="practice-layer">
+                            <h5>PH Tube</h5>
+                            <span>JavaScript · API</span>
                         </div>
-                    </div>
-                    <div class="row">
-                        <img src="styles/img/Letest_Project_img/G3 Asrchitects_6.png" alt="">
-                        <div class="layer">
+                    </a>
+                    <a href="#" class="practice-item" data-aos="zoom-in">
+                        <img src="styles/img/Letest_Project_img/G3 Asrchitects_6.png"
+                             alt="G3 Architects"
+                             loading="lazy">
+                        <div class="practice-layer">
                             <h5>G3 Architects</h5>
-                            <p>G3 Architect is a responsive architecture landing page built with HTML and CSS, featuring
-                                a clean layout, modern design, and well-structured sections such as banner, team,
-                                features, statistics, sponsors, and footer. The project highlights strong skills in
-                                responsive layout design, semantic HTML, and professional UI styling.</p>
-                            <a href="#" class="project-link">
-                                <i class="bx bx-link-external"></i>
-                            </a>
+                            <span>HTML · CSS</span>
                         </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- ================= GITHUB ================= -->
+        <section class="github section" id="github">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Open Source</span>
+                <h2 class="title">My <span>GitHub</span></h2>
+                <p class="section-sub">Browse my repositories. Source code is shared on request &mdash; tell me who you
+                    are and why you need it, and I&rsquo;ll reply by email.</p>
+            </div>
+
+            <div class="gh-wrap">
+                <!-- Profile card (filled live from the GitHub API, with a fallback) -->
+                <aside class="gh-profile" data-aos="fade-right">
+                    <div class="gh-avatar">
+                        <img id="ghAvatar" src="https://github.com/Tajuddin20424.png" alt="Md. Tajuddin on GitHub" loading="lazy"
+                             onerror="this.style.visibility='hidden'">
+                        <span class="gh-badge"><i class="bx bxl-github"></i></span>
+                    </div>
+                    <h3 id="ghName">Md. Tajuddin</h3>
+                    <a href="https://github.com/Tajuddin20424" target="_blank" rel="noopener" class="gh-user">@Tajuddin20424</a>
+                    <p class="gh-bio" id="ghBio">Python / Django developer building ERP &amp; business management systems.</p>
+
+                    <div class="gh-stats">
+                        <div><strong id="ghRepoCount">20+</strong><span>Repos</span></div>
+                        <div><strong id="ghFollowers">&ndash;</strong><span>Followers</span></div>
+                        <div><strong id="ghFollowing">&ndash;</strong><span>Following</span></div>
+                    </div>
+
+                    <div class="gh-langs">
+                        <span class="gh-langs-title">Top languages</span>
+                        <div class="gh-lang-bar" id="ghLangBar"></div>
+                        <ul class="gh-lang-list" id="ghLangList"></ul>
+                    </div>
+
+                    <div class="gh-actions">
+                        <a href="https://github.com/Tajuddin20424" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                            <i class="bx bxl-github"></i> Visit GitHub Profile
+                        </a>
+                        <button type="button" class="btn btn-outline btn-sm" data-request-code="">
+                            <i class="bx bx-lock-open-alt"></i> Request Source Code
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- Repositories -->
+                <div class="gh-main" data-aos="fade-left">
+                    <div class="gh-toolbar">
+                        <div class="gh-search">
+                            <i class="bx bx-search"></i>
+                            <input type="search" id="ghSearch" placeholder="Search repositories..." aria-label="Search repositories">
+                        </div>
+                        <span class="gh-count" id="ghCount">Loading repositories&hellip;</span>
+                    </div>
+                    <div class="gh-repos" id="ghRepos">
+                        <div class="gh-repo skeleton"></div><div class="gh-repo skeleton"></div>
+                        <div class="gh-repo skeleton"></div><div class="gh-repo skeleton"></div>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm gh-more" id="ghMore" hidden>
+                        <i class="bx bx-chevron-down"></i> <span>Show all repositories</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contribution graph -->
+            <div class="gh-graph" data-aos="fade-up">
+                <div class="gh-graph-head">
+                    <span class="cert-label"><i class="bx bx-git-commit"></i> Contribution activity</span>
+                    <a href="https://github.com/Tajuddin20424" target="_blank" rel="noopener">View on GitHub <i class="bx bx-right-arrow-alt"></i></a>
+                </div>
+                <div class="gh-graph-img">
+                    <img src="https://ghchart.rshah.org/0891b2/Tajuddin20424" alt="GitHub contribution chart of Tajuddin20424"
+                         loading="lazy" onerror="this.closest('.gh-graph').style.display='none'">
+                </div>
+            </div>
+
+            <!-- Code access policy -->
+            <div class="gh-policy" data-aos="fade-up">
+                <span class="gh-policy-icon"><i class="bx bx-shield-quarter"></i></span>
+                <div>
+                    <h4>Code access policy</h4>
+                    <p>Repositories can be viewed for review. To download or reuse source code, send a request &mdash;
+                        once approved, I&rsquo;ll share access by email (GitHub collaborator invite or a project zip).</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" data-request-code="">
+                    <i class="bx bx-envelope"></i> Request Access
+                </button>
+            </div>
+        </section>
+        <!-- ================= RESEARCH ================= -->
+        <section class="research section" id="research">
+            <div class="section-head" data-aos="fade-up">
+                <span class="eyebrow">Research</span>
+                <h2 class="title">Research &amp; <span>Publications</span></h2>
+                <p class="section-sub">Deep learning for medical imaging and open computer-vision datasets for Bangladesh.</p>
+            </div>
+
+            <!-- quick numbers -->
+            <div class="rs-stats" data-aos="fade-up">
+                <div><span class="rs-stat-icon"><i class="bx bx-file"></i></span><strong>1</strong><small>IEEE conference paper</small></div>
+                <div><span class="rs-stat-icon"><i class="bx bx-data"></i></span><strong>3</strong><small>Published datasets</small></div>
+                <div><span class="rs-stat-icon"><i class="bx bx-microphone"></i></span><strong>COMPAS</strong><small>Presented · Oct 2025</small></div>
+                <div><span class="rs-stat-icon"><i class="bx bx-brain"></i></span><strong>XAI</strong><small>Explainable AI focus</small></div>
+            </div>
+
+            <div class="research-wrap rs-wrap">
+                <!-- Featured paper -->
+                <article class="rs-paper" data-aos="fade-right">
+                    <!-- figures: click a thumbnail to switch, click the big image to zoom -->
+                    <div class="rs-figure">
+                        <button type="button" class="rs-figure-main" id="rsMain" data-cert-open="rfig1" aria-label="Enlarge research figure">
+                            <img src="styles/research_img/picture1.png" id="rsMainImg"
+                                 alt="PneumoniaXAttnNet – research figure" loading="lazy"
+                                 onerror="this.closest('.rs-figure').classList.add('no-img')">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                            <span class="rs-fig-caption" id="rsCaption"><i class="bx bx-image"></i> Research highlight</span>
+                        </button>
+                        <div class="rs-thumbs">
+                            <button type="button" class="rs-thumb active" data-fig="rfig1"
+                                    data-src="styles/research_img/picture1.png" data-caption="Research highlight">
+                                <img src="styles/research_img/picture1.png" alt="" loading="lazy">
+                                <span>Highlight</span>
+                            </button>
+                            <button type="button" class="rs-thumb" data-fig="rfig2"
+                                    data-src="styles/services/pneumonia.png" data-caption="Proposed model architecture">
+                                <img src="styles/services/pneumonia.png" alt="" loading="lazy">
+                                <span>Architecture</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="rs-paper-body">
+                        <div class="rs-paper-top">
+                            <span class="badge badge-ieee"><i class="bx bxs-award"></i> IEEE COMPAS 2025 · Presented</span>
+                            <span class="rs-type">Conference Paper</span>
+                        </div>
+                        <h3>PneumoniaXAttnNet: An Attention-Driven Xception Framework for Accurate Pneumonia
+                            Classification with XAI</h3>
+                        <div class="paper-facts">
+                            <span><i class="bx bx-hash"></i> Paper ID: 681</span>
+                            <span><i class="bx bx-calendar"></i> 23–24 Oct 2025</span>
+                            <span><i class="bx bx-map"></i> Islamic University, Kushtia</span>
+                        </div>
+                        <p class="rs-abstract">A deep learning model that classifies pneumonia from chest X-rays and explains
+                            its decisions with Explainable AI, so doctors can see <em>why</em> the model made a prediction.</p>
+
+                        <ul class="rs-points">
+                            <li><i class="bx bx-layer"></i><span><b>Pretrained Xception</b> with partial fine-tuning</span></li>
+                            <li><i class="bx bx-target-lock"></i><span><b>Channel + spatial attention</b> modules</span></li>
+                            <li><i class="bx bx-show-alt"></i><span><b>XAI heatmaps</b> highlight the affected lung areas</span></li>
+                            <li><i class="bx bx-git-compare"></i><span><b>Normal vs Pneumonia</b> classification</span></li>
+                        </ul>
+
+                        <div class="tags"><span>Deep Learning</span><span>Python</span><span>TensorFlow / Keras</span><span>XAI</span></div>
+
+                        <div class="project-links">
+                            <a href="https://www.researchgate.net/publication/400739445_PneumoniaXAttnNet_An_Attention-Driven_Xception_Framework_for_Accurate_Pneumonia_Classification_with_XAI"
+                               class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                                <i class="bx bx-file"></i> Read Paper
+                            </a>
+                            <button type="button" class="btn btn-outline btn-sm" data-cert-open="ieee">
+                                <i class="bx bx-award"></i> Certificate
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Datasets -->
+                <div class="datasets rs-datasets" data-aos="fade-left">
+                    <div class="rs-ds-head">
+                        <span class="mendeley-icon lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mendeley.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'M'}))"></span>
+                        <div>
+                            <h3>Published Datasets</h3>
+                            <small>Open data on Mendeley Data · free for research</small>
+                        </div>
+                    </div>
+
+                    <div class="rs-ds">
+                        <button type="button" class="rs-ds-thumb" data-cert-open="ds1" aria-label="Preview Bangladeshi Cow Breed Identification">
+                            <img src="styles/dataset_pictures/picture1.png" alt="" loading="lazy">
+                            <span class="rs-ds-num">01</span>
+                        </button>
+                        <div class="rs-ds-info">
+                            <h4>Bangladeshi Cow Breed Identification</h4>
+                            <p>Images for classifying local cow breeds with deep learning.</p>
+                            <div class="rs-ds-meta">
+                                <span><i class="bx bx-calendar"></i> Oct 2025</span>
+                                <button type="button" class="rs-doi" data-doi="10.17632/yd84s35d73.1" title="Copy DOI">
+                                    DOI: 10.17632/yd84s35d73.1 <i class="bx bx-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <a href="https://data.mendeley.com/datasets/yd84s35d73/1" class="rs-ds-link" target="_blank" rel="noopener" aria-label="Open dataset on Mendeley Data">
+                            <i class="bx bx-link-external"></i>
+                        </a>
+                    </div>
+
+                    <div class="rs-ds">
+                        <button type="button" class="rs-ds-thumb" data-cert-open="ds2" aria-label="Preview Bangladeshi Street Food Dataset">
+                            <img src="styles/dataset_pictures/picture2.png" alt="" loading="lazy">
+                            <span class="rs-ds-num">02</span>
+                        </button>
+                        <div class="rs-ds-info">
+                            <h4>Bangladeshi Street Food Dataset</h4>
+                            <p>Popular street-food images for food recognition models.</p>
+                            <div class="rs-ds-meta">
+                                <span><i class="bx bx-calendar"></i> Nov 2025</span>
+                                <button type="button" class="rs-doi" data-doi="10.17632/pjkrx3kk8h.2" title="Copy DOI">
+                                    DOI: 10.17632/pjkrx3kk8h.2 <i class="bx bx-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <a href="https://data.mendeley.com/datasets/pjkrx3kk8h/2" class="rs-ds-link" target="_blank" rel="noopener" aria-label="Open dataset on Mendeley Data">
+                            <i class="bx bx-link-external"></i>
+                        </a>
+                    </div>
+
+                    <div class="rs-ds">
+                        <button type="button" class="rs-ds-thumb" data-cert-open="ds3" aria-label="Preview RoadCrime-CCTV dataset">
+                            <img src="styles/dataset_pictures/picture3.png" alt="" loading="lazy">
+                            <span class="rs-ds-num">03</span>
+                        </button>
+                        <div class="rs-ds-info">
+                            <h4>RoadCrime-CCTV: Roadside Crime Detection</h4>
+                            <p>CCTV images for detecting roadside crime activities.</p>
+                            <div class="rs-ds-meta">
+                                <span><i class="bx bx-calendar"></i> Jun 2026</span>
+                                <button type="button" class="rs-doi" data-doi="10.17632/zck95d5zs7.1" title="Copy DOI">
+                                    DOI: 10.17632/zck95d5zs7.1 <i class="bx bx-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <a href="https://data.mendeley.com/drafts/zck95d5zs7" class="rs-ds-link" target="_blank" rel="noopener" aria-label="Open dataset on Mendeley Data">
+                            <i class="bx bx-link-external"></i>
+                        </a>
+                    </div>
+
+                    <div class="rs-note">
+                        <i class="bx bx-bulb"></i>
+                        <p>Interested in a research collaboration or ML implementation?
+                            <a href="#contact" data-service="ML / Research Support"
+                               data-msg="Hi Tajuddin, I'd like to discuss a research / machine learning project.">Let&rsquo;s talk <i class="bx bx-right-arrow-alt"></i></a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ================= CONTACT ================= -->
+        <section class="contact section" id="contact">
+            <div class="contact-text" data-aos="fade-right">
+                <span class="eyebrow">Contact</span>
+                <h2 class="title">Let's work <span>together</span></h2>
+                <p>Have a project in mind or a job opportunity? Send me a message — I usually reply within 24 hours.</p>
+                <div class="contact-cards">
+                    <a href="mailto:mttajuddin01@gmail.com" class="contact-card">
+                        <i class="bx bx-envelope"></i>
+                        <div><small>Email</small><span>mttajuddin01@gmail.com</span></div>
+                    </a>
+                    <a href="https://wa.me/8801754713814"
+                       target="_blank"
+                       rel="noopener"
+                       class="contact-card">
+                        <i class="bx bxl-whatsapp"></i>
+                        <div><small>WhatsApp / Phone</small><span>+880 1754-713814</span></div>
+                    </a>
+                    <div class="contact-card">
+                        <i class="bx bx-map"></i>
+                        <div><small>Location</small><span>Rampura, Dhaka, Bangladesh</span></div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.fiverr.com/mdtajuddin248"
+                       target="_blank"
+                       rel="noopener"
+                       class="social-pill fiverr"
+                       aria-label="Fiverr">
+                        <span class="brand-icon">
+                                <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/fiverr.svg" alt=""
+                                     onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'fi'}))">
+                            </span><span>Fiverr</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/md-tajuddin-08134022b/"
+                       target="_blank"
+                       rel="noopener"
+                       class="social-pill linkedin"
+                       aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span>
+                    </a>
+                    <a href="https://wa.me/8801754713814"
+                       target="_blank"
+                       rel="noopener"
+                       class="social-pill whatsapp"
+                       aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.facebook.com/mt.tajuddin.3/"
+                       target="_blank"
+                       rel="noopener"
+                       class="social-pill facebook"
+                       aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i><span>Facebook</span>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form" data-aos="fade-left">
+                <form action="https://formspree.io/f/mjyrvjbp"
+                      method="post"
+                      id="contactForm">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <select name="service" required>
+                        <option value="" disabled selected>What do you need?</option>
+                        <option>Job / Interview Opportunity</option>
+                        <option>ERP / Business Software</option>
+                        <option>Full-Stack Web Application</option>
+                        <option>Business Website</option>
+                        <option>ML / Research Support</option>
+                        <option>Other</option>
+                    </select>
+                    <textarea name="message"
+                              placeholder="Tell me about your project..."
+                              rows="6"
+                              required></textarea>
+                    <input type="hidden" name="_subject" id="contactSubject" value="New message from Portfolio">
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <i class="bx bx-send"></i> <span>Send Message</span>
+                    </button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </section>
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+            <div class="footer-inner">
+                <a href="#home" class="logo">Tajuddin<span>.</span></a>
+                <nav class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#github">GitHub</a>
+                    <a href="#research">Research</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <p>© <span id="year">2026</span> Md. Tajuddin. All rights reserved.</p>
+            </div>
+        </footer>
+        <!-- Certificate modal -->
+        <div class="cert-modal" id="certModal" aria-hidden="true">
+            <div class="cert-modal-box" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+                <div class="cert-modal-head">
+                    <div>
+                        <span class="cert-label"><i class="bx bxs-badge-check"></i> <span id="certModalLabel">Certificate of Completion</span></span>
+                        <h4 id="certModalTitle">Programming and Software Development <span class="nowrap">(Python-Django)</span></h4>
+                    </div>
+                    <button type="button" class="cert-close" data-cert-close aria-label="Close">
+                        <i class="bx bx-x"></i>
+                    </button>
+                </div>
+
+                <div class="cert-modal-img">
+                    <!-- same image as the thumbnail (path is copied by main.js) -->
+                    <img src="styles/internship_certificate/team-solutions-certificate.jpg" id="certModalImg"
+                         alt="Certificate of Completion – Md. Tajuddin, Team Solutions Bangladesh">
+                </div>
+
+                <div class="cert-modal-foot">
+                    <div class="cert-meta" id="certModalMeta">
+                        <span><i class="bx bx-buildings"></i> Team Solutions Bangladesh</span>
+                        <span><i class="bx bx-calendar"></i> 1 Apr 2026 – 31 Aug 2026</span>
+                        <span><i class="bx bx-user"></i> Md. Tajuddin</span>
+                    </div>
+                    <div class="cert-modal-actions">
+                        <a href="#" id="certPaper" class="btn btn-outline btn-sm" target="_blank" rel="noopener" style="display:none">
+                            <i class="bx bx-file" id="certLinkIcon"></i> <span id="certLinkText">Read Paper</span>
+                        </a>
+                        <a href="styles/internship_certificate/team-solutions-certificate.jpg" id="certDownload"
+                           class="btn btn-outline btn-sm" download="Md_Tajuddin_Certificate.jpg">
+                            <i class="bx bx-download"></i> Download
+                        </a>
+                        <button type="button" class="btn btn-primary btn-sm" data-cert-close>Close</button>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
-    <!-- Latest Project section part end -->
+        <!-- Project details modal (content is filled from script/main.js → projectData) -->
+        <div class="cert-modal project-modal" id="projectModal" aria-hidden="true">
+            <div class="cert-modal-box pm-box" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+                <div class="cert-modal-head">
+                    <div>
+                        <span class="cert-label"><i class="bx bx-code-alt"></i> <span id="pmLabel">Project</span></span>
+                        <h4 id="pmTitle">Project title</h4>
+                        <p class="pm-subtitle" id="pmSubtitle"></p>
+                    </div>
+                    <button type="button" class="cert-close" data-pm-close aria-label="Close">
+                        <i class="bx bx-x"></i>
+                    </button>
+                </div>
 
-    <!-- Contact section part start -->
-    <section class="contact" id="contact">
-        <div class="contact-text">
-            <h2>Contact <span>Me</span></h2>
-            <h4>Let's work Together</h4>
-            <p>If you have any questions or would like to work together, feel free to reach out!</p>
-            <div class="contact-list">
-                <li><i class="bx bxs-send"></i> mdtajuddin69@gmail.com</li>
-                <li><i class="bx bxs-phone"></i> 01754713814</li>
-            </div>
-            <div class="contact-icons">
-                <a href="#" style="--i:10"><i class='bx bxl-linkedin'></i></a>
-                <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
-                <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
-                <a href="#" style="--i:7"><i class='bx bxl-facebook'></i></a>
+                <div class="pm-body">
+                    <!-- Gallery -->
+                    <div class="pm-gallery">
+                        <div class="pm-main">
+                            <img id="pmMainImg" src="" alt="">
+                            <div class="pm-empty" id="pmEmpty">
+                                <i class="bx bx-image-alt"></i>
+                                <span>Screenshots coming soon</span>
+                            </div>
+                            <button type="button" class="pm-nav pm-prev" id="pmPrev" aria-label="Previous screenshot"><i class="bx bx-chevron-left"></i></button>
+                            <button type="button" class="pm-nav pm-next" id="pmNext" aria-label="Next screenshot"><i class="bx bx-chevron-right"></i></button>
+                            <span class="pm-counter" id="pmCounter"></span>
+                        </div>
+                        <div class="pm-thumbs" id="pmThumbs"></div>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="pm-details">
+                        <div class="pm-badges" id="pmBadges"></div>
+
+                        <div class="pm-meta" id="pmMeta"></div>
+
+                        <h5>Project Overview</h5>
+                        <p id="pmOverview"></p>
+
+                        <h5>Key Features</h5>
+                        <ul class="pm-features" id="pmFeatures"></ul>
+
+                        <h5>Technology Stack</h5>
+                        <div class="pm-stack" id="pmStack"></div>
+                    </div>
+                </div>
+
+                <div class="cert-modal-foot">
+                    <div class="cert-meta" id="pmNote"></div>
+                    <div class="cert-modal-actions">
+                        <a href="#" id="pmDemo" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                            <i class="bx bx-play-circle"></i> Live Demo
+                        </a>
+                        <a href="#" id="pmGithub" class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i> View on GitHub
+                        </a>
+                        <button type="button" class="btn btn-primary btn-sm" data-pm-close>Close</button>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <!-- Formspree Contact Form -->
-        <div class="contact-form">
-            <form action="https://formspree.io/f/maqqbdgg" method="POST" id="contactForm">
-                <input type="text" name="name" placeholder="Enter Your Name" required>
-                <input type="email" name="email" placeholder="Enter Your Email" required>
-                <input type="text" name="subject" placeholder="Enter Your Subject" required>
-                <textarea name="message" placeholder="Enter Your Message" rows="5" required></textarea>
-                <!-- Hidden fields for Formspree -->
-                <input type="hidden" name="_subject" value="New Contact Form Submission - Portfolio">
-                <input type="hidden" name="_replyto" value="mdtajuddin69@gmail.com">
-                <input type="hidden" name="_cc" value="mdtajuddin69@gmail.com">
-                <!-- Honeypot for spam protection -->
-                <input type="text" name="_gotcha" style="display:none">
-                <!-- <input type="submit" value="Submit" class="send" id="submitBtn"> -->
-                <input type="submit" class="btn-box" value="Send Massages" class="send" id="submitBtn">
-            </form>
+        <!-- Repository details modal (no GitHub link – code only on request) -->
+        <div class="cert-modal repo-modal" id="repoModal" aria-hidden="true">
+            <div class="cert-modal-box repo-box" role="dialog" aria-modal="true" aria-labelledby="repoTitle">
+                <div class="cert-modal-head">
+                    <div>
+                        <span class="cert-label"><i class="bx bx-book-bookmark"></i> Repository</span>
+                        <h4 id="repoTitle">Repository</h4>
+                        <code class="gh-slug repo-slug" id="repoSlug"></code>
+                    </div>
+                    <button type="button" class="cert-close" data-repo-close aria-label="Close">
+                        <i class="bx bx-x"></i>
+                    </button>
+                </div>
+                <div class="repo-body">
+                    <p class="repo-desc" id="repoDesc"></p>
+                    <div class="paper-facts" id="repoFacts"></div>
+                    <div class="repo-langs" id="repoLangs" hidden>
+                        <span class="gh-langs-title">Languages</span>
+                        <div class="gh-lang-bar" id="repoLangBar"></div>
+                        <ul class="gh-lang-list" id="repoLangList"></ul>
+                    </div>
+                    <span class="gh-langs-title">README</span>
+                    <div class="repo-readme" id="repoReadme"></div>
+                </div>
+                <div class="cert-modal-foot">
+                    <div class="cert-meta">
+                        <span><i class="bx bx-lock-alt"></i> Source code is shared on request only</span>
+                    </div>
+                    <div class="cert-modal-actions">
+                        <button type="button" class="btn btn-outline btn-sm" data-repo-close>Close</button>
+                        <button type="button" class="btn btn-primary btn-sm" id="repoRequest" data-request-code="">
+                            <i class="bx bx-lock-open-alt"></i> Request Code
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
-    </section>
-    <!-- Contact section part end -->
 
-    <!-- <div class="last-text">
-        <P>© 2026 — Developed with ❤️💕 by Md. Tajuddin. All Rights Reserved.</P>
-        <a href="#home" class="top"><i class="bx bx-up-arrow-alt"></i></a>
-    </div> -->
+        <!-- Source code request modal -->
+        <div class="cert-modal req-modal" id="reqModal" aria-hidden="true">
+            <div class="cert-modal-box req-box" role="dialog" aria-modal="true" aria-labelledby="reqTitle">
+                <div class="cert-modal-head">
+                    <div>
+                        <span class="cert-label"><i class="bx bx-lock-alt"></i> Source Code Request</span>
+                        <h4 id="reqTitle">Request access to the code</h4>
+                        <p class="req-sub">Your request goes to my email. I usually reply within 24&ndash;48 hours.</p>
+                    </div>
+                    <button type="button" class="cert-close" data-req-close aria-label="Close">
+                        <i class="bx bx-x"></i>
+                    </button>
+                </div>
+                <!-- sent with Formspree (same form as Contact) → mttajuddin01@gmail.com -->
+                <form class="req-form" id="reqForm" action="https://formspree.io/f/mjyrvjbp" method="post">
+                    <div class="form-row">
+                        <label>Your name<input type="text" name="name" required placeholder="Full name"></label>
+                        <label>Your email<input type="email" name="email" required placeholder="you@example.com"></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Repository<select name="repository" id="reqRepo" required>
+                            <option value="Any / not sure">Any / not sure</option>
+                        </select></label>
+                        <label>Purpose<select name="purpose" required>
+                            <option value="" disabled selected>Choose one</option>
+                            <option>Hiring / technical review</option>
+                            <option>Client project</option>
+                            <option>Learning / study</option>
+                            <option>Collaboration</option>
+                            <option>Other</option>
+                        </select></label>
+                    </div>
+                    <label><span>Company / organization <small>(optional)</small></span><input type="text" name="company" placeholder="Company name"></label>
+                    <label>Message<textarea name="message" rows="4" required placeholder="Briefly tell me how you plan to use the code..."></textarea></label>
+                    <input type="hidden" name="_subject" id="reqSubject" value="Source code request">
+                    <input type="hidden" name="form" value="Source code request">
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                    <div class="req-foot">
+                        <a href="mailto:mttajuddin01@gmail.com?subject=Source%20code%20request" class="req-mail" id="reqMail">
+                            <i class="bx bx-envelope"></i> or email mttajuddin01@gmail.com
+                        </a>
+                        <button type="submit" class="btn btn-primary btn-sm" id="reqSubmit">
+                            <i class="bx bx-send"></i> <span>Send Request</span>
+                        </button>
+                    </div>
+                    <p class="form-status" id="reqStatus"></p>
+                </form>
+            </div>
+        </div>
 
-    <div class="last-text">
-        <p>© 2026 — Developed with ❤️💕 by Md. Tajuddin. All Rights Reserved.</p>
-        <a href="#home" class="top" style="
-            position: fixed;
-            bottom: 2.1rem;
-            right: 2.1rem;
-            display: none;
-            z-index: 1000;
-        ">
-            <i class="bx bx-up-arrow-alt" style="
-                color: #000000;
-                background: #0ef;
-                font-size: 20px;
-                padding: 10px;
-                border-radius: 0.5rem;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            "></i>
+        <!-- Floating WhatsApp + Back to top -->
+        <a href="https://wa.me/8801754713814"
+           target="_blank"
+           rel="noopener"
+           class="wa-float"
+           aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
         </a>
-    </div>
-
-    <!-- JavaScript Files -->
-    <script src="script/main.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <!--  -->
- 
-
-</body>
-
+        <a href="#home" class="top" id="toTop" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
+        <!-- Scripts -->
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="script/main.js"></script>
+    </body>
 </html>
