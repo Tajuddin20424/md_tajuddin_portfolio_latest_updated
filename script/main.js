@@ -121,7 +121,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ---------- 6. Project filter ----------
     const filterBtns = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
+    // only the main project cards are filtered – Frontend Projects always stay visible
+    const projectCards = [...document.querySelectorAll('.project-card')].filter(c => !c.closest('.practice'));
 
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1468,6 +1469,259 @@ document.addEventListener('DOMContentLoaded', () => {
             ],
             github: 'https://github.com/Tajuddin20424/tea-house-with-daisyui',
             demo: 'https://tajuddin20424.github.io/tea-house-with-daisyui/'
+        },
+        // Gamer – Online Games Platform (HTML, CSS + vanilla JS, live on GitHub Pages)
+        gamer: {
+            label: 'Frontend · JavaScript',
+            title: 'Gamer – Online Games Platform',
+            subtitle: 'Browser-gaming platform with a searchable game library, favourites and a game loader',
+
+            badges: [
+                { text: 'Live website', type: 'green' },
+                { text: 'Vanilla JavaScript', type: 'blue' },
+                { text: 'Responsive', type: 'gray' }
+            ],
+
+            // pictures: styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/
+            images: [
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/01-Cover.png',
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/02-Game-Library.png',
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/03-Game-Loader.png',
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/04-Categories-About-Careers.png',
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/05-Features.png',
+                'styles/frontend_projects_img/Gamer-Zone-Portfolio-Images/06-Responsive.png'
+            ],
+
+            meta: [
+                { icon: 'bx-search', text: 'Live search, filters and sorting' },
+                { icon: 'bx-heart', text: 'Favourites saved in localStorage' },
+                { icon: 'bx-joystick', text: 'Simulated game loader' },
+                { icon: 'bx-globe', text: 'Hosted on GitHub Pages' }
+            ],
+
+            overview: 'Gamer is a responsive website for a browser-gaming platform, built with HTML, CSS and vanilla JavaScript. Players can search the game library, filter by category, sort by popularity or rating, and save favourites. Clicking Play opens a modal that simulates loading the game with a progress bar. The site also includes genre categories and a careers board filtered by country.',
+
+            features: [
+                'Game library rendered from a JavaScript array, with badges, ratings and play counts.',
+                'Live search, category chips and sorting (most played, top rated, A–Z).',
+                'Favourites with their own filter and a navbar counter, saved in localStorage.',
+                'Game loader modal with an animated progress bar, random tips and a ready screen.',
+                'Category cards that jump to filtered games, and a careers board filtered by country.',
+                'Animated gradient hero title, floating game cards and count-up stats.',
+                'Newsletter with email validation, sticky navbar with active link, mobile menu; fully responsive.',
+                'Technical: single state object (category, query, sort) – one function filters and sorts the list on every change.',
+                'Technical: data-driven UI – games, categories and jobs are generated from three arrays.',
+                'Technical: event delegation – one click listener handles chips, favourites, play, categories and job filters.',
+                'Technical: built with CSS custom properties, Grid and keyframe animations, with no CSS framework.',
+                'Technical: rebuilt from a static assignment – fixed invalid HTML, typos and broken links, and added all interactivity.'
+            ],
+
+            stack: [
+                { cat: 'Markup', tech: 'HTML5' },
+                { cat: 'Styling', tech: 'CSS3 (custom properties, Grid, animations)' },
+                { cat: 'Logic', tech: 'JavaScript (ES6)' },
+                { cat: 'Icons', tech: 'Font Awesome' },
+                { cat: 'Storage', tech: 'localStorage' },
+                { cat: 'Hosting', tech: 'GitHub Pages' }
+            ],
+
+            footer: [
+                { icon: 'bx-joystick', text: 'Online Games' },
+                { icon: 'bxl-javascript', text: 'Vanilla JavaScript' }
+            ],
+            github: 'https://github.com/Tajuddin20424/B8A2-Gamer-Zone',
+            demo: 'https://tajuddin20424.github.io/B8A2-Gamer-Zone/'
+        },
+        // P-Ticket – Smart Bus Ticketing (Tailwind CSS v4 + vanilla JS, live on GitHub Pages)
+        pticket: {
+            label: 'Frontend · JavaScript',
+            title: 'P-Ticket – Smart Bus Ticketing',
+            subtitle: 'Bus ticket booking app with a live seat map, coupons and an instant e-ticket',
+
+            badges: [
+                { text: 'Live website', type: 'green' },
+                { text: 'Tailwind CSS v4', type: 'blue' },
+                { text: 'Responsive', type: 'gray' }
+            ],
+
+            // pictures: styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/
+            images: [
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/01-Cover.png',
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/02-Seat-Map-and-Coupons.png',
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/03-Validation-and-E-Ticket.png',
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/04-Search-Offers-Steps.png',
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/05-Features.png',
+                'styles/frontend_projects_img/B9A5-P-Ticket-Portfolio-Images/06-Responsive.png'
+            ],
+
+            meta: [
+                { icon: 'bx-bus', text: '5 routes · 40-seat live seat map' },
+                { icon: 'bx-purchase-tag-alt', text: 'Coupons unlock at 4 seats' },
+                { icon: 'bx-receipt', text: 'E-ticket with PNR number' },
+                { icon: 'bx-globe', text: 'Hosted on GitHub Pages' }
+            ],
+
+            overview: 'P-Ticket is a responsive bus ticket booking app built with Tailwind CSS v4 and vanilla JavaScript. Travellers choose a route and date, then select up to four seats on a live seat map where booked seats are locked. With four seats selected, they can apply a discount coupon. After passing form validation, they confirm the booking and receive an e-ticket with a PNR number. Booked seats are saved in localStorage for that route and date.',
+
+            features: [
+                'Route search with 5 routes, each with its own bus, fare, timing and stops.',
+                'Live seat map (40 seats) with booked, available and selected states and a seats-left counter.',
+                '4-seat limit per ticket, with a warning on the fifth seat.',
+                'Coupon logic: NEW15 (15%) and Couple 20 (20%) unlock only at 4 seats and are removed if seats drop below 4.',
+                'Form validation: name, Bangladeshi mobile number pattern and optional email.',
+                'E-ticket modal with PNR, seats, route, date and amount paid.',
+                'Persistent bookings per route and date using localStorage.',
+                'Copy-to-clipboard coupons, count-up stats, mobile menu; fully responsive.',
+                'Technical: seeded random booked seats – the same route and date always show the same booked seats, so the demo stays consistent.',
+                'Technical: single state – one selected-seats array and discount value drive the seat map, the price summary and the button states.',
+                'Technical: event delegation – one click listener handles every seat, coupon copy and modal action.',
+                'Technical: rebuilt from an unfinished assignment – fixed a script error on load, broken HTML and wrong route data, and built all booking features.'
+            ],
+
+            stack: [
+                { cat: 'Markup', tech: 'HTML5' },
+                { cat: 'Styling', tech: 'Tailwind CSS v4' },
+                { cat: 'Logic', tech: 'JavaScript (ES6)' },
+                { cat: 'Storage', tech: 'localStorage' },
+                { cat: 'Hosting', tech: 'GitHub Pages' }
+            ],
+
+            footer: [
+                { icon: 'bx-bus', text: 'Ticket Booking' },
+                { icon: 'bxl-javascript', text: 'Vanilla JavaScript' }
+            ],
+            github: 'https://github.com/Tajuddin20424/B9A5-smart-ticketing',
+            demo: 'https://tajuddin20424.github.io/B9A5-smart-ticketing/'
+        },
+        // TSBD Corporate Website & CMS – Team Solutions Bangladesh (Django + MySQL, live)
+        cms: {
+            label: 'Python / Django · Live Company Website',
+            title: 'TSBD Corporate Website & CMS – Team Solutions Bangladesh',
+            subtitle: 'Official company website with a custom Django CMS dashboard',
+
+            badges: [
+                { text: 'Live in production', type: 'green' },
+                { text: 'Custom CMS', type: 'blue' },
+                { text: 'Django 4.2', type: 'gray' }
+            ],
+
+            // pictures: styles/TSBD-CMS-Portfolio-Images/
+            images: [
+                'styles/TSBD-CMS-Portfolio-Images/01-Cover.png',
+                'styles/TSBD-CMS-Portfolio-Images/02-Public-Website.png',
+                'styles/TSBD-CMS-Portfolio-Images/03-Projects-and-Team.png',
+                'styles/TSBD-CMS-Portfolio-Images/04-CMS-Dashboard.png',
+                'styles/TSBD-CMS-Portfolio-Images/05-Content-Management.png',
+                'styles/TSBD-CMS-Portfolio-Images/06-Architecture.png',
+                'styles/TSBD-CMS-Portfolio-Images/07-Features.png',
+                'styles/TSBD-CMS-Portfolio-Images/08-Responsive.png'
+            ],
+
+            meta: [
+                { icon: 'bx-buildings', text: 'Team Solutions Bangladesh · Dhaka' },
+                { icon: 'bx-globe', text: 'Live: <a href="https://teamsolutionsbangladesh.com/" target="_blank" rel="noopener">teamsolutionsbangladesh.com</a>' },
+                { icon: 'bx-grid-alt', text: 'CMS: <a href="https://teamsolutionsbangladesh.com/dashboard/" target="_blank" rel="noopener">/dashboard/</a> (staff login)' },
+                { icon: 'bx-data', text: 'Django 4.2 + MySQL' }
+            ],
+
+            overview: 'The official website of Team Solutions Bangladesh, a software company in Dhaka, built with Django and MySQL. The public site presents the company\'s services, client projects, software products, blog, team and a contact form. A custom dashboard lets the team update all of this content without touching code. Visitors\' contact messages are stored in the database and shown in the dashboard inbox.',
+
+            features: [
+                'Public website: home, about, services, projects, products, blog, team and contact pages.',
+                'Service and product detail pages with numbered feature modules, managed from the dashboard.',
+                'Project showcase linked to services, with live demo links.',
+                'Team profiles with readable URLs (for example /team/4/MdTajuddin/) and a JSON API for member details.',
+                'Contact form with server-side validation; messages are saved to MySQL and listed in the dashboard.',
+                'CMS dashboard: overview counts, plus add, edit and delete for services, projects, products, blog posts and team members.',
+                'Image uploads for products, projects and team; old images are deleted when replaced or removed.',
+                'AJAX team management using the Fetch API with CSRF-protected requests and no page reload.',
+                'Technical: multi-app Django architecture – website, dashboard, services, projects, products, blog, team and accounts.',
+                'Technical: raw SQL with parameterised queries (connection.cursor) on a MySQL schema, with transaction.atomic so a product and its modules are saved or deleted together.',
+                'Technical: schema-tolerant code – checks the table columns at runtime, so older database dumps still work.',
+                'Technical: environment-based settings with python-dotenv, static and media file handling, deployed to production.'
+            ],
+
+            stack: [
+                { cat: 'Backend', tech: 'Python, Django 4.2' },
+                { cat: 'Database', tech: 'MySQL (raw SQL, parameterised queries)' },
+                { cat: 'Frontend', tech: 'HTML5, CSS3, Bootstrap 5' },
+                { cat: 'Interaction', tech: 'JavaScript (Fetch API), AJAX' },
+                { cat: 'Images', tech: 'Pillow' },
+                { cat: 'Config / Deploy', tech: 'python-dotenv, production server' }
+            ],
+
+            footer: [
+                { icon: 'bx-buildings', text: 'Company website' },
+                { icon: 'bx-check-shield', text: 'Live in production' }
+            ],
+            github: 'https://github.com/Tajuddin20424/TSBD_CMS_Django_website_updated',
+            demo: 'https://teamsolutionsbangladesh.com/'
+        },
+
+        // RAAVE – Luxury Fashion Website (client project, HTML/CSS/vanilla JS, live on GitHub Pages)
+        raave: {
+            label: 'Client Project · Frontend',
+            title: 'RAAVE – Luxury Fashion Website',
+            subtitle: '30+ page website for a private luxury womenswear brand',
+
+            badges: [
+                { text: 'Client project', type: 'green' },
+                { text: '30+ pages', type: 'blue' },
+                { text: 'Responsive', type: 'gray' }
+            ],
+
+            // pictures: styles/RAAVE-Portfolio-Images/
+            images: [
+                'styles/RAAVE-Portfolio-Images/01-Cover.png',
+                'styles/RAAVE-Portfolio-Images/02-Menu-Search-Collections.png',
+                'styles/RAAVE-Portfolio-Images/03-Collection-Pages.png',
+                'styles/RAAVE-Portfolio-Images/04-Product-Detail.png',
+                'styles/RAAVE-Portfolio-Images/05-Brand-Experience.png',
+                'styles/RAAVE-Portfolio-Images/06-Client-Care-and-Accounts.png',
+                'styles/RAAVE-Portfolio-Images/07-Features.png',
+                'styles/RAAVE-Portfolio-Images/08-Responsive.png'
+            ],
+
+            meta: [
+                { icon: 'bx-briefcase-alt-2', text: 'Client: private womenswear brand (raave.life)' },
+                { icon: 'bx-palette', text: 'Black-and-gold editorial design' },
+                { icon: 'bx-file', text: '30+ pages, no framework' },
+                { icon: 'bx-globe', text: 'Hosted on GitHub Pages' }
+            ],
+
+            overview: 'RAAVE is a website I designed and built for a private luxury womenswear brand (raave.life). It has a dark, editorial black-and-gold look that matches the brand\'s exclusive image. The site covers the full shopping journey: a video home page, collections and product pages. It also has brand pages (About, Private Access, Gifting, Product Care), client care (call, email, contact, FAQ, help centre) and account pages.',
+
+            features: [
+                'Luxury editorial design: black-and-gold palette, serif typography and full-bleed cinematic imagery.',
+                'Video hero that autoplays muted, with a YouTube player and an MP4 fallback.',
+                'Full-screen collection menu with collection panels, product previews and slide navigation.',
+                'Collection pages (Midnight Authority, Private Ritual, Rare Edit / Limited 20) and a searchable product grid.',
+                'Product detail pages: image gallery, colour swatches, size select, size guide, "Contact an advisor" and detail accordions.',
+                'Brand pages: About, Private Access, Private Advisor, Art of Gifting, Product Care and Thank You.',
+                'Client care: call, email and contact pages, an FAQ with search, and a help centre.',
+                'Accounts and forms: sign in, create account and enquiry forms with required-field validation.',
+                'Fully responsive on mobile, tablet and desktop.',
+                'Technical: 30+ pages built with semantic HTML5, modular CSS and vanilla JavaScript, with no framework.',
+                'Technical: reusable components – header, drawer menu, accordions, modals and footer, shared across pages.',
+                'Technical: YouTube IFrame API integration with an MP4 fallback and autoplay handling when the tab is hidden or shown.',
+                'Technical: accessible interactions – keyboard support (Escape to close menus and drawers) and focus handling.'
+            ],
+
+            stack: [
+                { cat: 'Markup', tech: 'HTML5 (semantic)' },
+                { cat: 'Styling', tech: 'CSS3 (modular)' },
+                { cat: 'Logic', tech: 'JavaScript (ES6)' },
+                { cat: 'Video', tech: 'YouTube IFrame API, MP4 fallback' },
+                { cat: 'Icons / Fonts', tech: 'Font Awesome, Google Fonts' },
+                { cat: 'Hosting', tech: 'GitHub Pages' }
+            ],
+
+            footer: [
+                { icon: 'bx-briefcase-alt-2', text: 'Client work' },
+                { icon: 'bx-diamond', text: 'Luxury brand website' }
+            ],
+            github: 'https://github.com/Tajuddin20424/RAAVE_Professional_Final_Updated',
+            demo: 'https://tajuddin20424.github.io/RAAVE_Professional_Final_Updated/'
         }
     };
 
