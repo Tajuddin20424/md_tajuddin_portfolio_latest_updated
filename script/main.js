@@ -408,6 +408,217 @@ document.addEventListener('DOMContentLoaded', () => {
     // ✏️ Edit your project info here. Put screenshots in styles/internship_project/
     //    and paste your GitHub / live links (leave '' if you don't have one yet).
     const projectData = {
+        // HR & Payroll – Django ERP module (repo: erp_system_hr_and_payroll)
+        hrpayroll: {
+            label: 'Python / Django · ERP Module',
+            title: 'HR & Payroll – Django ERP Module',
+            subtitle: 'Employee records, head-wise salary setup, monthly salary sheets and automatic posting to accounts',
+
+            badges: [
+                { text: 'ERP module', type: 'green' },
+                { text: 'Django + MySQL', type: 'blue' },
+                { text: 'PDF reports', type: 'gray' }
+            ],
+
+            // pictures: styles/python_django_projects/hr_payroll_portfolio_pictures/
+            images: [
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/01-hr-payroll-cover.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/02-hr-payroll-modules.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/03-login.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/04-employee-personal-details.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/05-education-details.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/06-training-details.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/07-experience-details.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/08-designations.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/09-organization-details.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/10-salary-setup.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/11-monthly-salary-process.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/12-salary-sheet.png',
+                'styles/python_django_projects/hr_payroll_portfolio_pictures/13-salary-slip.png'
+            ],
+
+            meta: [
+                { icon: 'bx-group', text: 'Employee master data and 360° profile' },
+                { icon: 'bx-money', text: 'Head-wise salary setup and monthly payroll' },
+                { icon: 'bx-git-merge', text: 'Integrated with Accounts and Users' },
+                { icon: 'bx-file', text: 'PDF salary sheets and slips with ReportLab' }
+            ],
+
+            overview: 'The HR & Payroll module manages a company\'s employees and monthly payroll inside a multi-module Django ERP. HR keeps a full profile for every employee: personal, organisational, education, experience and training details. Each employee\'s salary structure is set up head by head (for example Basic, House Rent, TA/DA). Every month, payroll moves through a review step and becomes the final salary sheet. From the sheet, staff print salary slips and a PDF report, and the total salary is posted to the accounts as one transaction.',
+
+            features: [
+                'Employee master data: personal details with photo, plus department and designation (organisation details).',
+                'Education, experience and training records for every employee.',
+                'Employee 360° report: one page with the full profile, where education, experience and training can be added, edited or removed in place, with field validation.',
+                'Department and designation setup.',
+                'Head-wise salary setup: assign salary heads and amounts to each employee, with employee and head search and a duplicate check.',
+                'Monthly payroll review (middleware): import the salary setup for a month and year, adjust it (bonus, deduction, one-off changes), then save.',
+                'Salary sheet generation: move the reviewed data into the final salary sheet for that month. Re-generating safely replaces the old sheet instead of doubling it.',
+                'Salary sheet preview: salary heads become columns, grouped by employee with department, designation and a total per employee.',
+                'Salary slip for each employee, and a landscape A4 PDF salary sheet for the whole month.',
+                'Accounts posting: the month\'s payroll is saved as a transaction (reference SALARY-YYYY-MM) in the ERP\'s accounts module.',
+                'Technical: three-stage payroll flow – setup, then monthly review, then final sheet. HR can correct a month\'s figures without changing anyone\'s base salary.',
+                'Technical: dynamic pivot in Python – salary rows are grouped per employee and the salary heads become the columns of the sheet and PDF automatically, so a new head needs no code change.',
+                'Technical: raw SQL with parameterised queries on MySQL, joining the payroll, employee, department, designation and transaction-head tables.',
+                'Technical: data integrity – duplicate checks for salary setup and for each month\'s sheet, and server-side validation of numbers and dates.',
+                'Technical: PDF generation with ReportLab for salary sheets and slips.',
+                'Technical: AJAX-driven UI with jQuery – search, month and year combos, inline edit and saves without page reloads.',
+                'Technical: integrated with the ERP\'s Accounts (transaction heads, transactions) and Users modules.'
+            ],
+
+            stack: [
+                { cat: 'Backend', tech: 'Python, Django' },
+                { cat: 'Database', tech: 'MySQL (raw SQL, parameterised queries)' },
+                { cat: 'Interaction', tech: 'jQuery, AJAX' },
+                { cat: 'PDF', tech: 'ReportLab' },
+                { cat: 'Frontend', tech: 'HTML5, CSS3, Bootstrap' }
+            ],
+
+            footer: [
+                { icon: 'bx-group', text: 'HR & Payroll ERP' },
+                { icon: 'bxl-django', text: 'Python / Django' }
+            ],
+            github: 'https://github.com/Tajuddin20424/erp_system_hr_and_payroll',
+            demo: ''
+        },
+        // Hotel Management – Django ERP module (repo: erp_system_hotel_management)
+        hotel: {
+            label: 'Python / Django · ERP Module',
+            title: 'Hotel Management – Django ERP Module',
+            subtitle: 'Guest check-in, room and bed occupancy, room transfers and billing inside a multi-module ERP',
+
+            badges: [
+                { text: 'ERP module', type: 'green' },
+                { text: 'Django + MySQL', type: 'blue' },
+                { text: 'PDF reports', type: 'gray' }
+            ],
+
+            // pictures: styles/python_django_projects/hotel_portfolio_pictures/
+            images: [
+                'styles/python_django_projects/hotel_portfolio_pictures/01-hotel-cover.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/02-hotel-modules.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/03-login.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/04-guest-information.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/05-bed-categories.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/06-bed-transfer.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/07-new-booking-payment.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/08-hotel-payment-list.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/09-invoice-preview.png',
+                'styles/python_django_projects/hotel_portfolio_pictures/10-consolidated-report.png'
+            ],
+
+            meta: [
+                { icon: 'bx-hotel', text: 'Hotel front desk and billing' },
+                { icon: 'bx-bed', text: 'Live bed occupancy and room transfers' },
+                { icon: 'bx-git-merge', text: 'Integrated with Accounts, Users and SR' },
+                { icon: 'bx-file', text: 'PDF reports with ReportLab' }
+            ],
+
+            overview: 'The Hotel Management module handles a hotel\'s daily front-desk and billing operations inside a multi-module Django ERP. Staff set up room categories and beds, register guests with their booking details and check them in to a vacant bed. They can move guests between rooms and bill them for their stay and services. Live occupancy, payments, dues and party payments are tracked, and every transaction links to the ERP\'s accounts.',
+
+            features: [
+                'Room setup: room or bed categories, and individual beds with occupancy status (vacant or occupied).',
+                'Guest registration: guest profile with title, mobile, gender, date of birth, nationality, address, booking source and guest category, plus a photo upload and a duplicate-guest check.',
+                'Check-in and check-out: assign a guest to a bed category and a vacant bed, with check-in and check-out dates, remarks and status.',
+                'Room transfer: move a guest to another bed. The system checks that the new bed is vacant and not the same bed, then frees the old bed, occupies the new one and keeps a transfer history.',
+                'Live occupancy summary: vacant and occupied bed counts at a glance.',
+                'Hotel billing: search a guest, add room charges and services, then save the bill with discount, received amount, payment and due.',
+                'Due collection and party payments: collect dues per invoice, or apply a lump-sum payment FIFO across the guest\'s oldest unpaid bills first.',
+                'Reports and previews: payment list with filters (guest, SR, user, date) and PDF payment previews and reports.',
+                'Guest transaction history: all bills and payments for a guest in one place.',
+                'Technical: raw SQL with parameterised queries on a shared MySQL schema (hotel__guests__info, hotel__check__in__details, hotel__bed__info, hotel__bed__transfers, transaction__mains, transaction__details).',
+                'Technical: transaction.atomic, so a guest, their check-in and the bed status save together or not at all.',
+                'Technical: allocate_amount() splits discount, received, payment and due across bill lines with Decimal, so line totals always match the invoice total.',
+                'Technical: FIFO payment algorithm that settles the oldest dues first.',
+                'Technical: unique transaction ID generator for hotel bills.',
+                'Technical: AJAX-driven UI with jQuery – guest search, dependent category and vacant-bed combo boxes, autocomplete and saves without page reloads.',
+                'Technical: PDF generation with ReportLab for payment previews and reports.',
+                'Technical: integrated with the ERP\'s Accounts, Users / transaction parties and SR modules.'
+            ],
+
+            stack: [
+                { cat: 'Backend', tech: 'Python, Django' },
+                { cat: 'Database', tech: 'MySQL (raw SQL, parameterised queries)' },
+                { cat: 'Interaction', tech: 'jQuery, AJAX' },
+                { cat: 'PDF', tech: 'ReportLab' },
+                { cat: 'Frontend', tech: 'HTML5, CSS3, Bootstrap' }
+            ],
+
+            footer: [
+                { icon: 'bx-hotel', text: 'Hotel Management ERP' },
+                { icon: 'bxl-django', text: 'Python / Django' }
+            ],
+            github: 'https://github.com/Tajuddin20424/erp_system_hotel_management',
+            demo: ''
+        },
+        // Diagnostic Center Management – Django ERP module (repo: erp_system_diagnosis)
+        diagnosis: {
+            label: 'Python / Django · ERP Module',
+            title: 'Diagnostic Center Management – Django ERP Module',
+            subtitle: 'Patient billing, referral commissions, lab reports and PDF reports inside a multi-module ERP',
+
+            badges: [
+                { text: 'ERP module', type: 'green' },
+                { text: 'Django + MySQL', type: 'blue' },
+                { text: 'PDF reports', type: 'gray' }
+            ],
+
+            // pictures: styles/python_django_projects/diagnosis_portfolio_pictures/
+            images: [
+                'styles/python_django_projects/diagnosis_portfolio_pictures/01-erp-cover.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/02-erp-modules.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/03-login.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/04-patients.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/05-diagnosis-billing.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/06-referral-report.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/07-salary-sheet.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/08-bed-transfer.png',
+                'styles/python_django_projects/diagnosis_portfolio_pictures/09-all-transaction-report.png'
+            ],
+
+            meta: [
+                { icon: 'bx-plus-medical', text: 'Diagnostic center operations' },
+                { icon: 'bx-receipt', text: 'Invoices with Code128 barcode' },
+                { icon: 'bx-git-merge', text: 'Integrated with Accounts, Doctors, SR & Users' },
+                { icon: 'bx-file', text: 'PDF reports with ReportLab' }
+            ],
+
+            overview: 'The Diagnosis module manages the daily operations of a diagnostic center inside a multi-module Django ERP. Front-desk staff register patients and create test invoices, linking the referring doctor and sales representative (SR). Payments are collected as cash, due or with a discount. The lab enters test results against the invoice and prints a branded lab report. Management tracks each doctor\'s and SR\'s referral commission, due collections, party payments and income and expenses through filtered, printable PDF reports.',
+
+            features: [
+                'Patient registration and test billing: patient search, test (product) search, and doctor and SR autocomplete. Invoices are saved with bill amount, discount, net amount, paid and due.',
+                'Invoice printing with barcode: every diagnosis invoice prints as a PDF with a Code128 barcode.',
+                'Referral commission setup: set a commission per test group and test for each doctor and each SR, as a fixed amount (Tk) or a percentage. Copy one doctor\'s full setup to another in one click.',
+                'Referral report: commission earned by each doctor or SR over a date range, viewed in the browser or exported as a PDF.',
+                'Lab parameter setup: parameters by category and test head, with unit and normal reference range.',
+                'Biochemistry result entry: find the invoice by autocomplete, load its tests, enter results against the reference ranges, then preview and print the lab report as a PDF.',
+                'Due collection and party payments: collect dues with an optional due discount. Party payments are applied FIFO across a party\'s oldest unpaid invoices first.',
+                'Payments, receipts and office expenses: payment and receive vouchers, plus office bazar (daily expense) entries, with list pages and PDF reports.',
+                'Salesman (SR) reports: transaction summary and detailed reports by SR, filterable by doctor, patient and user, with PDF export.',
+                'Technical: raw SQL with parameterised queries on a shared MySQL schema (transaction__mains, transaction__details, patient_info, lab_results, referral_setup), with transaction.atomic so an invoice and its detail rows always save together.',
+                'Technical: upsert logic (INSERT … ON DUPLICATE KEY UPDATE) for referral setups, so saving or copying a doctor\'s commissions never creates duplicates.',
+                'Technical: a shared allocate_amount() helper splits discounts and payments across invoice lines using Decimal, so line totals always add up exactly to the invoice total.',
+                'Technical: FIFO payment algorithm that pays off the oldest dues first and updates each invoice\'s paid and due amounts.',
+                'Technical: PDF generation with ReportLab – invoices with barcodes, lab reports, and referral, payment and salesman reports.',
+                'Technical: AJAX-driven UI with jQuery – autocomplete, dependent combo boxes, filtered lists and saves without page reloads, all with CSRF-protected requests.',
+                'Technical: integrated with the ERP\'s Accounts (transaction heads, groups, categories), Doctors, SR and Users modules.'
+            ],
+
+            stack: [
+                { cat: 'Backend', tech: 'Python, Django' },
+                { cat: 'Database', tech: 'MySQL (raw SQL, parameterised queries)' },
+                { cat: 'Interaction', tech: 'jQuery, AJAX' },
+                { cat: 'PDF / Barcode', tech: 'ReportLab (Code128)' },
+                { cat: 'Frontend', tech: 'HTML5, CSS3, Bootstrap' }
+            ],
+
+            footer: [
+                { icon: 'bx-plus-medical', text: 'Diagnostic Center ERP' },
+                { icon: 'bxl-django', text: 'Python / Django' }
+            ],
+            github: 'https://github.com/Tajuddin20424/erp_system_diagnosis',
+            demo: ''
+        },
         school: {
             label: 'Internship Project · Team Solutions Bangladesh',
             title: 'School / Student Management System',
@@ -420,9 +631,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 { text: 'Django', type: 'gray' }
             ],
 
-            // screenshots: styles/internship_project_pictures/picture1.png ... picture10.png
+            // screenshots: styles/python_django_projects/internship_project_pictures/picture1.png ... picture10.png
             images: Array.from({ length: 10 }, (_, i) =>
-                `styles/internship_project_pictures/picture${i + 1}.png`),
+                `styles/python_django_projects/internship_project_pictures/picture${i + 1}.png`),
 
             meta: [
                 { icon: 'bx-buildings', text: 'Team Solutions Bangladesh' },
@@ -1605,16 +1816,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 { text: 'Django 4.2', type: 'gray' }
             ],
 
-            // pictures: styles/TSBD-CMS-Portfolio-Images/
+            // pictures: styles/python_django_projects/TSBD-CMS-Portfolio-Images/
             images: [
-                'styles/TSBD-CMS-Portfolio-Images/01-Cover.png',
-                'styles/TSBD-CMS-Portfolio-Images/02-Public-Website.png',
-                'styles/TSBD-CMS-Portfolio-Images/03-Projects-and-Team.png',
-                'styles/TSBD-CMS-Portfolio-Images/04-CMS-Dashboard.png',
-                'styles/TSBD-CMS-Portfolio-Images/05-Content-Management.png',
-                'styles/TSBD-CMS-Portfolio-Images/06-Architecture.png',
-                'styles/TSBD-CMS-Portfolio-Images/07-Features.png',
-                'styles/TSBD-CMS-Portfolio-Images/08-Responsive.png'
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/01-Cover.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/02-Public-Website.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/03-Projects-and-Team.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/04-CMS-Dashboard.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/05-Content-Management.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/06-Architecture.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/07-Features.png',
+                'styles/python_django_projects/TSBD-CMS-Portfolio-Images/08-Responsive.png'
             ],
 
             meta: [

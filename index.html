@@ -917,25 +917,36 @@
                 <button class="filter-btn" data-filter="other">Other</button>
             </div>
             <div class="projects-grid">
-                <!-- ERP: featured -->
+                <!-- ERP – Diagnostic Center module: featured (popup content is in script/main.js → projectData.diagnosis) -->
                 <article class="project-card featured" data-cat="django" data-aos="zoom-in">
-                    <div class="project-thumb placeholder">
-                        <!-- TODO: replace with ERP screenshot: <img src="styles/img/projects/erp.png" alt="ERP"> -->
-                        <i class="bx bx-buildings"></i>
+                    <div class="project-thumb shot" data-project-open="diagnosis" role="button" tabindex="0"
+                         aria-label="View Diagnostic Center Management details" style="justify-content:center">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>erp-system / diagnosis</b></span>
+                        <span class="shot-img">
+                            <img src="styles/python_django_projects/diagnosis_portfolio_pictures/01-erp-cover.png"
+                                 alt="Diagnostic Center Management – Django ERP module"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
                         <span class="badge">Featured</span>
                     </div>
                     <div class="project-body">
-                        <h3>ERP System — HR &amp; Payroll, Hotel Management</h3>
+                        <h3>Diagnostic Center Management &mdash; Django ERP Module</h3>
                         <p>
-                            A modular ERP with role-based access control, employee salary setup, monthly salary sheets,
-                            AJAX-powered CRUD and optimized reporting using Django ORM and MySQL.
+                            A diagnostic center module for a Django ERP: patient billing, doctor and SR referral commissions,
+                            lab result reports, due collection and PDF reports.
                         </p>
                         <div class="tags">
-                            <span>Django</span><span>MySQL</span><span>AJAX</span><span>Bootstrap</span>
+                            <span>Python</span><span>Django</span><span>MySQL</span><span>jQuery / AJAX</span><span>ReportLab</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn btn-primary btn-sm"><i class="bx bx-play-circle"></i> Live Demo</a>
-                            <a href="#" class="btn btn-outline btn-sm"><i class="bx bxl-github"></i> Code</a>
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="diagnosis">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.diagnosis.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="diagnosis" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
                         </div>
                     </div>
                 </article>
@@ -945,7 +956,7 @@
                          aria-label="View TSBD Corporate Website and CMS details">
                         <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>teamsolutionsbangladesh.com</b></span>
                         <span class="shot-img">
-                            <img src="styles/TSBD-CMS-Portfolio-Images/01-Cover.png"
+                            <img src="styles/python_django_projects/TSBD-CMS-Portfolio-Images/01-Cover.png"
                                  alt="TSBD Corporate Website and CMS – Team Solutions Bangladesh"
                                  loading="lazy">
                             <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
@@ -1001,9 +1012,73 @@
                         </div>
                     </div>
                 </article>
+                <!-- Hotel Management – Django ERP module: details popup (content is in script/main.js → projectData.hotel) -->
                 <article class="project-card" data-cat="django" data-aos="zoom-in">
-                    <div class="project-thumb placeholder">
-                        <i class="bx bxs-school"></i>
+                    <div class="project-thumb shot" data-project-open="hotel" role="button" tabindex="0"
+                         aria-label="View Hotel Management details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>erp-system / hotel</b></span>
+                        <span class="shot-img">
+                            <img src="styles/python_django_projects/hotel_portfolio_pictures/01-hotel-cover.png"
+                                 alt="Hotel Management – Django ERP module"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">ERP Module</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Hotel Management &mdash; Django ERP Module</h3>
+                        <p>A hotel management module for a Django ERP: guest check-in, room and bed occupancy, room transfers, billing, due collection and PDF reports.</p>
+                        <div class="tags"><span>Python</span><span>Django</span><span>MySQL</span><span>jQuery / AJAX</span><span>ReportLab</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="hotel">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.hotel.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="hotel" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- HR & Payroll – Django ERP module: details popup (content is in script/main.js → projectData.hrpayroll) -->
+                <article class="project-card" data-cat="django" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="hrpayroll" role="button" tabindex="0"
+                         aria-label="View HR &amp; Payroll details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>erp-system / hr-payroll</b></span>
+                        <span class="shot-img">
+                            <img src="styles/python_django_projects/hr_payroll_portfolio_pictures/01-hr-payroll-cover.png"
+                                 alt="HR &amp; Payroll – Django ERP module"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
+                        <span class="badge badge-intern">ERP Module</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>HR &amp; Payroll &mdash; Django ERP Module</h3>
+                        <p>An HR and payroll module for a Django ERP: employee records, head-wise salary setup, monthly salary sheets, salary slips and automatic posting to accounts.</p>
+                        <div class="tags"><span>Python</span><span>Django</span><span>MySQL</span><span>jQuery / AJAX</span><span>ReportLab</span></div>
+                        <div class="project-links">
+                            <button type="button" class="btn btn-primary btn-sm" data-project-open="hrpayroll">
+                                <i class="bx bx-detail"></i> View Details
+                            </button>
+                            <!-- GitHub link is set in script/main.js → projectData.hrpayroll.github -->
+                            <a href="#" class="btn btn-outline btn-sm" data-project-github="hrpayroll" target="_blank" rel="noopener">
+                                <i class="bx bxl-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- School / Student Management: details popup (content is in script/main.js → projectData.school) -->
+                <article class="project-card" data-cat="django" data-aos="zoom-in">
+                    <div class="project-thumb shot" data-project-open="school" role="button" tabindex="0"
+                         aria-label="View School / Student Management System details">
+                        <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><b>student-management / dashboard</b></span>
+                        <span class="shot-img">
+                            <img src="styles/python_django_projects/internship_project_pictures/picture1.png"
+                                 alt="School / Student Management System – dashboard"
+                                 loading="lazy">
+                            <span class="cert-zoom"><i class="bx bx-zoom-in"></i></span>
+                        </span>
                         <span class="badge badge-intern">Internship Project</span>
                     </div>
                     <div class="project-body">
